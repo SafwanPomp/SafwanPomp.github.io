@@ -1,158 +1,211 @@
 <!DOCTYPE html>
-<html lang="ca">
+<html lang="ca" data-bs-theme="light">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>web de Safwan</title>
+  <title>1r Trimestre · Safwan Azzarfan</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet">
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/highlight.min.js" integrity="sha512-EBLzUL8XLl+va/zAsmXwS7Z2B1F9HUHkZwyS/VKwh3S7T/U0nF4BaU29EP/ZSf6zgiIxYAnKLu6bJ8dqpmX5uw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/es/core.min.js" integrity="sha512-GuVoeU19Vs7el8GKo3lq2ogzwCIRBuQDnSL0rtHD4KVq3EymKgG4Uj/SEbbggJ+o+ocAcwdbn8hPSgdVPKdPlQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/css.min.js" integrity="sha512-fQhadp2Av4sRhTYd9TEggQW4NrosThwDUXIMLin90uepvmCZG0mRTdPVtHujrXD22qMTtdQlrAEdvWocezI8ow==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/javascript.min.js" integrity="sha512-yfJUrNGEC39mHLjZ37CZG69Ij9Vnan7NHxXVuuBxafgfk4F+n7j/NhNWtyhKGTYEgWfgUqzPYMZJZY1HIsPCbQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/styles/github-dark.min.css" integrity="sha512-rO+olRTkcf304DQBxSWxln8JXCzTHlKnIdnMUwYvQa9/Jd4cQaNkItIUj6Z4nvW1dqK0SKXLbn9h4KwZTNtAyw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
   <style>
-    /* 1. Submenús en mode fosc */
-    body[data-bs-theme="dark"] .dropdown-menu {
-      background-color: #2c2c2c !important;
-      border-color: #444;
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
     }
-    body[data-bs-theme="dark"] .dropdown-item {
-      color: #f8f9fa !important;
-    }
-    body[data-bs-theme="dark"] .dropdown-item:hover,
-    body[data-bs-theme="dark"] .dropdown-item:focus {
-      background-color: #3c3c3c !important;
-      color: #ffffff !important;
-    }
-
-    /* 2. Botó mode fosc/clar només icona */
-    #themeToggle {
-      border: none;
-      background: transparent;
-      font-size: 1.3rem;
-      color: inherit;
-    }
-
-    /* 3. Hamburguesa blanca en mode fosc */
-    .navbar-toggler {
-      border: none;
-    }
-    .navbar-toggler-icon {
-      background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%280,0,0,0.7%29' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
-    }
-    body[data-bs-theme="dark"] .navbar-toggler-icon {
-      background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255,255,255,0.9%29' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
-    }
-
-    /* 4. Logo circular i adaptatiu */
-    .logo {
-      width: 40px;
-      height: 40px;
-      object-fit: cover;
-    }
-    @media (max-width: 576px) {
-      .logo {
-        width: 30px;
-        height: 30px;
-      }
-    }
-    @media (min-width: 992px) {
-      .logo {
-        width: 50px;
-        height: 50px;
-      }
+    .calcul-caixa {
+      background-color: var(--bs-tertiary-bg);
+      border: 1px solid var(--bs-border-color);
+      border-radius: 10px;
+      padding: 1rem;
     }
   </style>
 </head>
-<body data-bs-theme="light">
-  <!-- Navbar -->
-  <nav class="navbar navbar-expand-lg navbar-light shadow sticky-top">
-    <div class="container-fluid">
-      <!-- 5. Logo i text -->
-      <a class="navbar-brand d-flex align-items-center" href="https://safwanpomp.github.io//">
-        <img src="https://safwanpomp.github.io//logo.png" alt="Logo" class="logo rounded-circle me-2">
-        <span class="fw-bold">Web de Safwan</span>
-      </a>
+<body>
 
-      <!-- Botó menú mòbil -->
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+  <nav class="navbar navbar-expand-lg bg-body border-bottom mb-4">
+    <div class="container">
+      <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="../index.html">
+        <img src="../logo.png" alt="Logo" width="30" height="30" onerror="this.style.display='none'">
+        <span>Safwan Azzarfan</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
         <span class="navbar-toggler-icon"></span>
       </button>
-
-      <!-- Menú -->
-      <div class="collapse navbar-collapse" id="navbarNav">
-        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-          <!-- Projecte 1 -->
-          <li class="nav-item dropdown">
-            <a class="nav-link dropdown-toggle" href="#" id="proj1Dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-              <i class="fa-solid fa-diagram-project me-1"></i> IA vs Google Academy
-            </a>
-            <ul class="dropdown-menu" aria-labelledby="proj1Dropdown">
-              <li><a class="dropdown-item" href="https://safwanpomp.github.io/IA"><i class="fa-solid fa-code me-1"></i> comparem fonts d'informació</a></li>
-              <li><a class="dropdown-item" href="#"><i class="fa-solid fa-database me-1"></i> Projecte 1.2</a></li>
-            </ul>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto gap-2 align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="../index.html">Inici</a></li>
+          <li class="nav-item"><a class="nav-link active" href="index.html">1r Trimestre</a></li>
+          <li class="nav-item"><a class="nav-link" href="../d/index.html">2n Trimestre</a></li>
+          <li class="nav-item">
+            <button id="canviTema" class="btn btn-sm btn-outline-secondary">Canviar tema</button>
           </li>
-          <!-- Projecte 2 -->
-          <li class="nav-item dropdown">
-            <a class="nav-link dropdown-toggle" href="#" id="proj2Dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-              <i class="fa-solid fa-folder-open me-1"></i> Projecte 2
-            </a>
-            <ul class="dropdown-menu" aria-labelledby="proj2Dropdown">
-              <li><a class="dropdown-item" href="#"><i class="fa-solid fa-chart-line me-1"></i> Projecte 2.1</a></li>
-              <li><a class="dropdown-item" href="#"><i class="fa-solid fa-cogs me-1"></i> Projecte 2.2</a></li>
-            </ul>
-          </li>
-             <li class="nav-item dropdown">
-            <a class="nav-link dropdown-toggle" href="#" id="proj2Dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-              <i class="fa-solid fa-folder-open me-1"></i> fzdvhkfxhcvbjnkgfxhvnk
-            </a>
-            <ul class="dropdown-menu" aria-labelledby="proj2Dropdown">
-              <li><a class="dropdown-item" href="https://safwanpomp.github.io/d"><i class=""></i>GOGOGOGO</a></li>
-              <li><a class="dropdown-item" href="#"><i class="fa-solid fa-cogs me-1"></i> Projecte 2.2</a></li>
-            </ul>
-          </li>
-        <!-- Botó mode clar/fosc -->
-        <button id="themeToggle" class="ms-2"><i class="fa-solid fa-moon"></i></button>
+        </ul>
       </div>
     </div>
   </nav>
-  
- <!-- Contingut -->
-  <main class="container py-5">
-    <h1 class="display-5 fw-bold mb-4">Comparació de IA i Google Acadèmic</h1>
-    <p class="lead">Vull comparar diverses eines de IA amb  <a href="https://scholar.google.com/?hl=es">Google Acadèmic</a>. En el meu cas e de comparar 
-      en aquesta pàgina trobaras informació sobre els nutrients de la LIMONA de cultiu ecologic o 
-      cultiu convencional</p>
-    <p> Els nutrients que compararem són:Vitamines,minerals,polifenols,carotenoides...etc</p>
-    <p></p><i> LLM(Lange Language Model)</i> que no és intel·ligencia artificial general perque és intel·ligencia artificial estreta.
-  Jo estudiare el Albercoc, concretamnet si hi ha diferència estadisticament significatives entre l'Albercoc ecològic i convencional.
-  Es a dir, si té més nutrients beneficiosos com: vitamines,minerals,polifenols,carotenoides...etc, un Albercoc ecològic o convencional.</p>
-    <p class="lead"> He buscat en Google Acadèmic " Prunus armeniaca conventional organic,polifenols" i he trobat diversos
-      articles científics que citaré en format APA7 amb taules i gràfics amb experiments reals</p>
-     <p class="lead"> El primer article que compararé amb una IA té la seguent referència APA7. APA7 vol dir Associació Americana
-       de Psicólegs sèptima edició. És molt important perquè és un sistema de citar articles científics que comença amb el cognoms dels autors 
-       i l'inicial del nom seguit de l'any de poblicació entre parèntesi i a continuació el títol de l'article i el nom de la revista i per
-     finalitzar el volum de la revista i la pàgina inicial i final</p>
-    <p class="lead">Sánchez-Bravo, P., Martínez-Tomé, J., Hernández, F., Sendra, E., & Noguera-Artiaga, L. (2023). Conventional vs. organic: 
-      Evaluation of nutritional, functional and sensory quality of Citrus limon. Foods, 12(23), Artículo 4304.<a href="https://doi.org/10.3390/foods12234304"> [cite: 1] </a>
-      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
-  <script>
-    // Mode clar/fosc amb canvi d'icona
-    const themeToggle = document.getElementById('themeToggle');
-    const themeIcon = themeToggle.querySelector('i');
 
-    themeToggle.addEventListener('click', () => {
-      if (document.body.getAttribute('data-bs-theme') === 'dark') {
-        document.body.setAttribute('data-bs-theme', 'light');
-        themeIcon.classList.remove('fa-sun');
-        themeIcon.classList.add('fa-moon');
-      } else {
-        document.body.setAttribute('data-bs-theme', 'dark');
-        themeIcon.classList.remove('fa-moon');
-        themeIcon.classList.add('fa-sun');
-      }
+  <main class="container mb-5" style="max-width: 900px;">
+    <h1 class="fw-bold mb-2">1r Trimestre: IA vs Google Acadèmic (Ceba)</h1>
+    <p class="text-body-secondary mb-4">
+      Aquí explico el que hem fet per comparar una IA amb estudis de Google Acadèmic i comprovar les dades de la ceba (<em>Allium cepa</em>) ecològica i convencional amb la t.
+    </p>
+
+    <div class="card mb-4">
+      <div class="card-body">
+        <h5 class="fw-bold">1. IA vs Google Acadèmic i els estudis</h5>
+        <p class="small mb-2">
+          A classe hem vist que una IA (com ChatGPT o Gemini) et contesta ràpid, però a vegades diu coses generals sense ensenyar d'on surten. A Google Acadèmic pots buscar estudis científics per comprovar si el que diuen els documents és veritat o no.
+        </p>
+        <p class="small mb-0">
+          Jo he agafat la <strong>ceba (<em>Allium cepa</em>)</strong> ecològica i convencional d'un estudi (Gundersen et al., 2000) per mirar els minerals en mg/kg i comprovar les dades.
+        </p>
+      </div>
+    </div>
+
+    <div class="card mb-4">
+      <div class="card-body">
+        <h5 class="fw-bold">2. Taula de dades de la ceba (mg/kg, pes fresc)</h5>
+        <p class="small text-body-secondary">
+          Aquestes són les dades de la taula de l'estudi (mitjana, desviació estàndard SD, n i p value del t test):
+        </p>
+        <div class="table-responsive">
+          <table class="table table-sm table-bordered text-center small mb-0">
+            <thead class="table-light">
+              <tr>
+                <th>Element</th>
+                <th>n Eco</th>
+                <th>Mitjana Eco (mg/kg)</th>
+                <th>SD Eco (mg/kg)</th>
+                <th>n Conv</th>
+                <th>Mitjana Conv (mg/kg)</th>
+                <th>SD Conv (mg/kg)</th>
+                <th>p (t test)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="table-warning">
+                <td><strong>Ca</strong></td>
+                <td>91</td>
+                <td>142</td>
+                <td>55,6</td>
+                <td>98</td>
+                <td>197</td>
+                <td>84,1</td>
+                <td><strong>0,0213</strong></td>
+              </tr>
+              <tr>
+                <td><strong>Fe</strong></td>
+                <td>95</td>
+                <td>3,2</td>
+                <td>0,746</td>
+                <td>101</td>
+                <td>2,65</td>
+                <td>0,798</td>
+                <td>0,0948</td>
+              </tr>
+              <tr>
+                <td><strong>K</strong></td>
+                <td>90</td>
+                <td>1830</td>
+                <td>1180</td>
+                <td>105</td>
+                <td>1640</td>
+                <td>935</td>
+                <td>0,6440</td>
+              </tr>
+              <tr>
+                <td><strong>Mg</strong></td>
+                <td>96</td>
+                <td>109</td>
+                <td>18,2</td>
+                <td>106</td>
+                <td>102</td>
+                <td>16,9</td>
+                <td>0,0377</td>
+              </tr>
+              <tr>
+                <td><strong>Na</strong></td>
+                <td>94</td>
+                <td>159</td>
+                <td>54,4</td>
+                <td>98</td>
+                <td>214</td>
+                <td>111</td>
+                <td>0,6376</td>
+              </tr>
+              <tr>
+                <td><strong>P</strong></td>
+                <td>94</td>
+                <td>421</td>
+                <td>80,4</td>
+                <td>108</td>
+                <td>439</td>
+                <td>74,7</td>
+                <td>0,8248</td>
+              </tr>
+              <tr>
+                <td><strong>S</strong></td>
+                <td>95</td>
+                <td>1210</td>
+                <td>542</td>
+                <td>108</td>
+                <td>1230</td>
+                <td>478</td>
+                <td>0,4105</td>
+              </tr>
+              <tr>
+                <td><strong>Si</strong></td>
+                <td>84</td>
+                <td>8,99</td>
+                <td>3,39</td>
+                <td>97</td>
+                <td>11,0</td>
+                <td>7,11</td>
+                <td>0,3202</td>
+              </tr>
+              <tr>
+                <td><strong>Zn</strong></td>
+                <td>95</td>
+                <td>3,5</td>
+                <td>1,16</td>
+                <td>101</td>
+                <td>3,36</td>
+                <td>1,42</td>
+                <td>0,6657</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="card mb-4">
+      <div class="card-body">
+        <h5 class="fw-bold">3. Comprovació amb la t (amb el Ca)</h5>
+        <p class="small">
+          Ho hem fet per comprovar els números de l'estudi amb el Calci (Ca). Com que les dues variàncies no són iguals, fem servir la fórmula de la t i els graus de llibertat de Welch-Satterthwaite (no n1 + n2 - 2):
+        </p>
+
+        <div class="calcul-caixa small mb-3">
+          <p class="mb-1"><strong>Dades del Ca:</strong> Eco: n1 = 91, mitjana = 142 mg/kg, SD = 55,6 mg/kg (s1² = 3091,36 (mg/kg)²) · Conv: n2 = 98, mitjana = 197 mg/kg, SD = 84,1 mg/kg (s2² = 7072,81 (mg/kg)²)</p>
+          <p class="mb-1"><strong>Càlcul de t:</strong> t = (142 - 197) / arrel(3091,36/91 + 7072,81/98) = -55 / arrel(33,9710 + 72,1715) = -55 / 10,3025 ≈ <strong>-5,339</strong> (valor absolut: <strong>5,339</strong>)</p>
+          <p class="mb-0"><strong>Graus de llibertat (df):</strong> df = (33,9710 + 72,1715)² / [(33,9710²/90) + (72,1715²/97)] = 11266,23 / (12,8226 + 53,7000) ≈ <strong>169</strong></p>
+        </div>
+
+        <p class="small mb-0">
+          <strong>Què surt al final:</strong> Si mirem la taula t amb α = 0,05 i df ≈ 169, el valor crític ronda 1,974 (bilateral) o 1,654 (unilateral). Com que 5,339 és més gran i el p value de la taula és 0,0213 (menor que 0,05), sí que hi ha diferència significativa en el Ca entre la ceba convencional (197 mg/kg) i l'ecològica (142 mg/kg). Això ens ajuda a comprovar els documents i a no fiar-nos només del que digui una IA a ull.
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="container py-3 border-top small text-body-secondary">
+    Safwan Azzarfan · 1r Trimestre
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    document.getElementById('canviTema').addEventListener('click', () => {
+      const html = document.documentElement;
+      html.setAttribute('data-bs-theme', html.getAttribute('data-bs-theme') === 'dark' ? 'light' : 'dark');
     });
   </script>
 </body>
