@@ -77,4 +77,26 @@
           <span class="badge bg-secondary mb-2">3r Trimestre</span>
           <h5 class="fw-bold">Encara no començat</h5>
           <p class="small text-body-secondary mb-2">
-            L'objectiu és ser creatiu utiltzant eines molt avançades de aprenentatge automàtic com ml5.js que permetrà que quan jo miro la càmara del meu ordinador detecti els sentiments de la meva cara i canvii la
+            L'objectiu és ser creatiu utiltzant eines molt avançades de aprenentatge automàtic com ml5.js que permetrà que quan jo miro la càmara del meu ordinador detecti els sentiments de la meva cara i canvii la forma o la cara del personatge de còmic que he triat.
+          </p>
+          <p class="small text-body-secondary mb-0">
+            <em>De moment encara no es pot interactuar (encara no ho hem fet a classe).</em>
+          </p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="container py-3 border-top small text-body-secondary">
+    Safwan Azzarfan · Digitalització
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    document.getElementById('canviTema').addEventListener('click', () => {
+      const html = document.documentElement;
+      html.setAttribute('data-bs-theme', html.getAttribute('data-bs-theme') === 'dark' ? 'light' : 'dark');
+    });
+  </script>
+</body>
+</html>
