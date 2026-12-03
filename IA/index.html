@@ -9,34 +9,49 @@
   <style>
     body {
       font-family: system-ui, -apple-system, sans-serif;
+      line-height: 1.65;
+    }
+    .targeta-bloc {
+      border-radius: 12px;
     }
     .calcul-caixa {
       background-color: var(--bs-tertiary-bg);
       border: 1px solid var(--bs-border-color);
       border-radius: 10px;
-      padding: 1rem;
+      padding: 1.15rem 1.25rem;
+    }
+    .cita-doi {
+      background-color: var(--bs-tertiary-bg);
+      border-left: 4px solid #0d6efd;
+      border-radius: 0 8px 8px 0;
+      padding: 0.9rem 1.1rem;
     }
     .fraccio {
       display: inline-flex;
       flex-direction: column;
       align-items: center;
       vertical-align: middle;
-      margin: 0 0.25rem;
-      line-height: 1.15;
+      margin: 0 0.3rem;
+      line-height: 1.2;
     }
     .fraccio .num {
       border-bottom: 1px solid currentColor;
-      padding: 0 0.3rem 0.1rem 0.3rem;
+      padding: 0 0.35rem 0.12rem 0.35rem;
     }
     .fraccio .den {
-      padding: 0.1rem 0.3rem 0 0.3rem;
+      padding: 0.12rem 0.35rem 0 0.35rem;
+    }
+    .taula-imatge img {
+      max-height: 460px;
+      width: auto;
+      max-width: 100%;
     }
   </style>
 </head>
 <body>
 
-  <nav class="navbar navbar-expand-lg bg-body border-bottom mb-4">
-    <div class="container">
+  <nav class="navbar navbar-expand-lg bg-body border-bottom mb-5">
+    <div class="container" style="max-width: 920px;">
       <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="../index.html">
         <img src="../logo.png" alt="Logo" width="30" height="30" onerror="this.style.display='none'">
         <span>Safwan Azzarfan</span>
@@ -57,52 +72,59 @@
     </div>
   </nav>
 
-  <main class="container mb-5" style="max-width: 900px;">
-    <h1 class="fw-bold mb-2">1r Trimestre: IA vs Google Acadèmic (Ceba)</h1>
-    <p class="text-body-secondary mb-4">
-      Aquí explico el que hem fet per comparar una IA amb estudis de Google Acadèmic i comprovar les dades de la ceba (<em>Allium cepa</em>) ecològica i convencional amb la t.
-    </p>
+  <main class="container mb-5" style="max-width: 920px;">
+    <div class="mb-5">
+      <span class="badge bg-success mb-2">1r Trimestre · Digitalització</span>
+      <h1 class="fw-bold mb-2">IA vs Google Acadèmic (Ceba)</h1>
+      <p class="text-body-secondary mb-0">
+        Comparació entre una resposta d'IA i un estudi científic de Google Acadèmic sobre la ceba (<em>Allium cepa</em>) ecològica i convencional, comprovant les dades amb la prova t.
+      </p>
+    </div>
 
-    <div class="card mb-4">
-      <div class="card-body">
-        <h5 class="fw-bold">1. IA vs Google Acadèmic, autors i el DOI</h5>
-        <p class="small mb-2">
+    <!-- 1. IA vs Google Acadèmic, autors i DOI -->
+    <div class="card targeta-bloc shadow-sm mb-5">
+      <div class="card-body p-4">
+        <h5 class="fw-bold mb-3">1. IA vs Google Acadèmic, autors i el DOI</h5>
+        <p class="small mb-3">
           A classe hem vist que una IA (com ChatGPT o Gemini) et respon ràpid, però a vegades diu coses generals sense ensenyar d'on surten. A Google Acadèmic pots buscar articles científics per veure les dades reals i comprovar si el que diuen els documents té sentit.
         </p>
-        <p class="small mb-2">
+        <p class="small mb-3">
           Jo he agafat la <strong>ceba (<em>Allium cepa</em>, varietat Hysam)</strong> ecològica i convencional d'un estudi fet a Dinamarca per <strong>Vagn Gundersen, Iben Ellegaard Bechmann, Annette Behrens i Stefan Stürup</strong> (any 2000), publicat a la revista <em>Journal of Agricultural and Food Chemistry</em> (volum 48, número 12, pàgines 6094–6102).
         </p>
-        <div class="p-3 rounded bg-body-tertiary border small mb-2">
-          <strong>Referència (estil APA 7):</strong><br>
+
+        <div class="cita-doi small mb-3">
+          <div class="fw-semibold mb-1">Referència (estil APA 7):</div>
           Gundersen, V., Bechmann, I. E., Behrens, A., &amp; Stürup, S. (2000). Comparative investigation of concentrations of major and trace elements in organic and conventional Danish agricultural crops. 1. Onions (<em>Allium cepa</em> Hysam) and peas (<em>Pisum sativum</em> Ping Pong). <em>Journal of Agricultural and Food Chemistry</em>, 48(12), 6094–6102. https://doi.org/10.1021/jf0009652
         </div>
+
         <p class="small mb-0 text-body-secondary">
-          <strong>Què és el DOI?</strong> El DOI (<em>Digital Object Identifier</em>) és com el "DNI" d'un article digital perquè no es perdi encara que canviï l'enllaç de la web. En aquest PDF surt el codi <code>10.1021/jf0009652</code> (i en estil APA 7 s'acostuma a escriure amb <code>https://doi.org/</code> davant quan l'article en té).
+          <strong>Què és el DOI?</strong> El DOI (<em>Digital Object Identifier</em>) és un identificador estable per a documents digitals perquè es puguin localitzar encara que canviï l'adreça web. En aquest article apareix el codi <code>10.1021/jf0009652</code> (i en format APA 7 s'acostuma a escriure amb <code>https://doi.org/</code> davant quan el document en disposa).
         </p>
       </div>
     </div>
 
-    <div class="card mb-4">
-      <div class="card-body">
-        <h5 class="fw-bold">2. Taula de l'estudi (Table 3, p. 6096)</h5>
-        <p class="small text-body-secondary">
-          Aquesta és la imatge de la taula del document de Gundersen et al. (2000) amb els elements principals en mg/kg de pes fresc (mitjana, desviació estàndard SD, mínim, màxim i p value del test F i del test t):
+    <!-- 2. Taula de l'estudi -->
+    <div class="card targeta-bloc shadow-sm mb-5">
+      <div class="card-body p-4">
+        <h5 class="fw-bold mb-2">2. Taula de l'estudi (Table 3, p. 6096)</h5>
+        <p class="small text-body-secondary mb-3">
+          Captura de la taula del document de Gundersen et al. (2000) amb els elements principals en mg/kg de pes fresc (mitjana, desviació estàndard SD, mínim, màxim i p value del test F i del test t):
         </p>
-        <div class="text-center border rounded p-2 bg-body-tertiary">
+        <div class="taula-imatge text-center border rounded-3 p-3 bg-body-tertiary">
           <img src="../Table.png" alt="Table 3. Elements in Onions: Major Components (mg/kg, fresh weight)" class="img-fluid rounded">
         </div>
       </div>
     </div>
 
-    <!-- 3A. Calci (Ca) -->
-    <div class="card mb-4">
-      <div class="card-body">
-        <h5 class="fw-bold">3. Comprovació amb la t · Calci (Ca)</h5>
-        <p class="small">
+    <!-- 3. Calci (Ca) -->
+    <div class="card targeta-bloc shadow-sm mb-5">
+      <div class="card-body p-4">
+        <h5 class="fw-bold mb-2">3. Comprovació amb la t · Calci (Ca)</h5>
+        <p class="small mb-3">
           Comencem pel <strong>Calci (Ca)</strong> en mg/kg. Com que les variàncies no són iguals, fem servir la t i els graus de llibertat de Welch-Satterthwaite (no n1 + n2 − 2):
         </p>
 
-        <div class="table-responsive mb-3">
+        <div class="table-responsive mb-4">
           <table class="table table-sm table-bordered text-center align-middle small mb-0">
             <thead class="table-light">
               <tr>
@@ -133,7 +155,7 @@
         </div>
 
         <div class="calcul-caixa small mb-3">
-          <p class="mb-2">
+          <p class="mb-3">
             <strong>Càlcul de t (Ca):</strong><br>
             t =
             <span class="fraccio">
@@ -168,48 +190,21 @@
           </p>
         </div>
 
-        <div class="table-responsive mb-3">
-          <table class="table table-sm table-bordered text-center align-middle small mb-0">
-            <thead class="table-light">
-              <tr>
-                <th>Contrast (&alpha; = 0,05, df &approx; 169)</th>
-                <th>Valor crític taula t</th>
-                <th>Comparació</th>
-                <th>Resultat</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><strong>Bilateral</strong></td>
-                <td>&approx; 1,974</td>
-                <td>5,339 &gt; 1,974</td>
-                <td><strong>Diferència significativa</strong></td>
-              </tr>
-              <tr>
-                <td><strong>Unilateral</strong></td>
-                <td>&approx; 1,654</td>
-                <td>5,339 &gt; 1,654</td>
-                <td><strong>Diferència significativa</strong></td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-
         <p class="small mb-0">
-          <strong>Conclusió del Ca:</strong> Tant en bilateral com en unilateral supera el valor crític, i a la taula el p value és <strong>0,0213</strong> (&lt; 0,05), així que en el calci sí que hi ha diferència entre convencional (197 mg/kg) i ecològica (142 mg/kg).
+          <strong>Conclusió del Ca:</strong> Amb &alpha; = 0,05 i df &approx; 169 (valor crític &approx; 1,974 bilateral / &approx; 1,654 unilateral), 5,339 supera el valor crític i a la taula el p value és <strong>0,0213</strong> (&lt; 0,05), així que sí que hi ha diferència entre convencional (197 mg/kg) i ecològica (142 mg/kg).
         </p>
       </div>
     </div>
 
-    <!-- 3B. Ferro (Fe) -->
-    <div class="card mb-4">
-      <div class="card-body">
-        <h5 class="fw-bold">4. Comprovació amb la t · Ferro (Fe)</h5>
-        <p class="small">
-          També he fet la comprovació amb el <strong>Ferro (Fe)</strong> en mg/kg seguint el mateix sistema (t i graus de llibertat de Welch-Satterthwaite):
+    <!-- 4. Ferro (Fe) -->
+    <div class="card targeta-bloc shadow-sm mb-5">
+      <div class="card-body p-4">
+        <h5 class="fw-bold mb-2">4. Comprovació amb la t · Ferro (Fe)</h5>
+        <p class="small mb-3">
+          Seguim amb el <strong>Ferro (Fe)</strong> en mg/kg amb Welch-Satterthwaite:
         </p>
 
-        <div class="table-responsive mb-3">
+        <div class="table-responsive mb-4">
           <table class="table table-sm table-bordered text-center align-middle small mb-0">
             <thead class="table-light">
               <tr>
@@ -240,7 +235,7 @@
         </div>
 
         <div class="calcul-caixa small mb-3">
-          <p class="mb-2">
+          <p class="mb-3">
             <strong>Càlcul de t (Fe):</strong><br>
             t =
             <span class="fraccio">
@@ -275,41 +270,174 @@
           </p>
         </div>
 
-        <div class="table-responsive mb-3">
+        <p class="small mb-0">
+          <strong>Conclusió del Fe:</strong> Amb les dades de mostra (3,20 mg/kg en ecològica i 2,65 mg/kg en convencional), el valor 4,987 supera el valor crític per a df &approx; 194 (&approx; 1,972 bilateral / &approx; 1,653 unilateral), mentre que a la taula de l'article el p value del t test és <strong>0,0948</strong> (&gt; 0,05).
+        </p>
+      </div>
+    </div>
+
+    <!-- 5. Magnesi (Mg) -->
+    <div class="card targeta-bloc shadow-sm mb-5">
+      <div class="card-body p-4">
+        <h5 class="fw-bold mb-2">5. Comprovació amb la t · Magnesi (Mg)</h5>
+        <p class="small mb-3">
+          Ara fem el <strong>Magnesi (Mg)</strong> en mg/kg amb el mateix procediment:
+        </p>
+
+        <div class="table-responsive mb-4">
           <table class="table table-sm table-bordered text-center align-middle small mb-0">
             <thead class="table-light">
               <tr>
-                <th>Contrast (&alpha; = 0,05, df &approx; 194)</th>
-                <th>Valor crític taula t</th>
-                <th>Comparació</th>
-                <th>Resultat</th>
+                <th>Grup (Mg)</th>
+                <th>n</th>
+                <th>Mitjana</th>
+                <th>SD</th>
+                <th>Variància (s²)</th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <td><strong>Bilateral</strong></td>
-                <td>&approx; 1,972</td>
-                <td>4,987 &gt; 1,972</td>
-                <td><strong>Diferència significativa</strong></td>
+                <td><strong>Ecològica</strong></td>
+                <td>96</td>
+                <td>109 mg/kg</td>
+                <td>18,2 mg/kg</td>
+                <td>331,24 (mg/kg)²</td>
               </tr>
               <tr>
-                <td><strong>Unilateral</strong></td>
-                <td>&approx; 1,653</td>
-                <td>4,987 &gt; 1,653</td>
-                <td><strong>Diferència significativa</strong></td>
+                <td><strong>Convencional</strong></td>
+                <td>106</td>
+                <td>102 mg/kg</td>
+                <td>16,9 mg/kg</td>
+                <td>285,61 (mg/kg)²</td>
               </tr>
             </tbody>
           </table>
         </div>
 
+        <div class="calcul-caixa small mb-3">
+          <p class="mb-3">
+            <strong>Càlcul de t (Mg):</strong><br>
+            t =
+            <span class="fraccio">
+              <span class="num">109 − 102</span>
+              <span class="den">&radic;(331,24/96 + 285,61/106)</span>
+            </span>
+            =
+            <span class="fraccio">
+              <span class="num">7</span>
+              <span class="den">&radic;(3,4504 + 2,6944)</span>
+            </span>
+            =
+            <span class="fraccio">
+              <span class="num">7</span>
+              <span class="den">2,4789</span>
+            </span>
+            &approx; <strong>2,824</strong>
+          </p>
+          <p class="mb-0">
+            <strong>Graus de llibertat (df):</strong><br>
+            df =
+            <span class="fraccio">
+              <span class="num">(3,4504 + 2,6944)²</span>
+              <span class="den">(3,4504² / 95) + (2,6944² / 105)</span>
+            </span>
+            =
+            <span class="fraccio">
+              <span class="num">37,7586</span>
+              <span class="den">0,1253 + 0,0691</span>
+            </span>
+            &approx; 194,23 &rarr; <strong>194</strong>
+          </p>
+        </div>
+
         <p class="small mb-0">
-          <strong>Conclusió del Fe:</strong> Amb aquestes dades de mostra (mitjanes 3,20 mg/kg en ecològica i 2,65 mg/kg en convencional), el valor 4,987 supera el valor crític de la taula t tant en bilateral com en unilateral, tot i que a la taula de l'article el p value del t test surt <strong>0,0948</strong> (per sobre de 0,05). Això ens recorda que cal fixar-se bé en com es fa el contrast a cada estudi i no fiar-se només d'una resposta ràpida d'una IA.
+          <strong>Conclusió del Mg:</strong> Amb &alpha; = 0,05 i df &approx; 194, el valor 2,824 supera els valors crítics (&approx; 1,972 bilateral / &approx; 1,653 unilateral), i a la taula el p value del t test surt <strong>0,0377</strong> (&lt; 0,05), mostrant diferència entre ecològica (109 mg/kg) i convencional (102 mg/kg).
+        </p>
+      </div>
+    </div>
+
+    <!-- 6. Fòsfor (P) -->
+    <div class="card targeta-bloc shadow-sm mb-4">
+      <div class="card-body p-4">
+        <h5 class="fw-bold mb-2">6. Comprovació amb la t · Fòsfor (P)</h5>
+        <p class="small mb-3">
+          Per acabar, comprovem el <strong>Fòsfor (P)</strong> en mg/kg:
+        </p>
+
+        <div class="table-responsive mb-4">
+          <table class="table table-sm table-bordered text-center align-middle small mb-0">
+            <thead class="table-light">
+              <tr>
+                <th>Grup (P)</th>
+                <th>n</th>
+                <th>Mitjana</th>
+                <th>SD</th>
+                <th>Variància (s²)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Ecològica</strong></td>
+                <td>94</td>
+                <td>421 mg/kg</td>
+                <td>80,4 mg/kg</td>
+                <td>6464,16 (mg/kg)²</td>
+              </tr>
+              <tr>
+                <td><strong>Convencional</strong></td>
+                <td>108</td>
+                <td>439 mg/kg</td>
+                <td>74,7 mg/kg</td>
+                <td>5580,09 (mg/kg)²</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="calcul-caixa small mb-3">
+          <p class="mb-3">
+            <strong>Càlcul de t (P):</strong><br>
+            t =
+            <span class="fraccio">
+              <span class="num">421 − 439</span>
+              <span class="den">&radic;(6464,16/94 + 5580,09/108)</span>
+            </span>
+            =
+            <span class="fraccio">
+              <span class="num">−18</span>
+              <span class="den">&radic;(68,7677 + 51,6675)</span>
+            </span>
+            =
+            <span class="fraccio">
+              <span class="num">−18</span>
+              <span class="den">10,9743</span>
+            </span>
+            &approx; <strong>−1,640</strong> &nbsp;(|t| = <strong>1,640</strong>)
+          </p>
+          <p class="mb-0">
+            <strong>Graus de llibertat (df):</strong><br>
+            df =
+            <span class="fraccio">
+              <span class="num">(68,7677 + 51,6675)²</span>
+              <span class="den">(68,7677² / 93) + (51,6675² / 107)</span>
+            </span>
+            =
+            <span class="fraccio">
+              <span class="num">14504,64</span>
+              <span class="den">50,8494 + 24,9489</span>
+            </span>
+            &approx; 191,36 &rarr; <strong>191</strong>
+          </p>
+        </div>
+
+        <p class="small mb-0">
+          <strong>Conclusió del P:</strong> En el Fòsfor, |t| = 1,640 no arriba al valor crític bilateral (&approx; 1,972 per a df &approx; 191) i a la taula el p value del t test és <strong>0,8248</strong> (&gt; 0,05), per la qual cosa no hi ha diferència significativa entre 421 mg/kg (ecològica) i 439 mg/kg (convencional).
         </p>
       </div>
     </div>
   </main>
 
-  <footer class="container py-3 border-top small text-body-secondary">
+  <footer class="container py-3 border-top small text-body-secondary" style="max-width: 920px;">
     Safwan Azzarfan · 1r Trimestre
   </footer>
 
