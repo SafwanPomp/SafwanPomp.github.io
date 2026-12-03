@@ -54,125 +54,23 @@
         <p class="small mb-2">
           A classe hem vist que una IA (com ChatGPT o Gemini) et contesta ràpid, però a vegades diu coses generals sense ensenyar d'on surten. A Google Acadèmic pots buscar estudis científics per comprovar si el que diuen els documents és veritat o no.
         </p>
-        <p class="small mb-0">
+        <p class="small mb-2">
           Jo he agafat la <strong>ceba (<em>Allium cepa</em>)</strong> ecològica i convencional d'un estudi (Gundersen et al., 2000) per mirar els minerals en mg/kg i comprovar les dades.
+        </p>
+        <p class="small mb-0 text-body-secondary">
+          <strong>Document d'on he tret la taula:</strong> Gundersen, V., Bechmann, I. E., Behrens, A., &amp; Stürup, S. (2000). Comparative investigation of concentrations of major and trace elements in organic and conventional Danish agricultural crops. 1. Onions (<em>Allium cepa</em> Hysam) and peas (<em>Pisum sativum</em> Ping Pong). <em>Journal of Agricultural and Food Chemistry</em>, 48(12), 6094–6102.
         </p>
       </div>
     </div>
 
     <div class="card mb-4">
       <div class="card-body">
-        <h5 class="fw-bold">2. Taula de dades de la ceba (mg/kg, pes fresc)</h5>
+        <h5 class="fw-bold">2. Taula de l'estudi (Table 3, p. 6096)</h5>
         <p class="small text-body-secondary">
-          Aquestes són les dades de la taula de l'estudi (mitjana, desviació estàndard SD, n i p value del t test):
+          Aquesta és la imatge de la taula del document de Gundersen et al. (2000) amb els elements principals en mg/kg de pes fresc:
         </p>
-        <div class="table-responsive">
-          <table class="table table-sm table-bordered text-center small mb-0">
-            <thead class="table-light">
-              <tr>
-                <th>Element</th>
-                <th>n Eco</th>
-                <th>Mitjana Eco (mg/kg)</th>
-                <th>SD Eco (mg/kg)</th>
-                <th>n Conv</th>
-                <th>Mitjana Conv (mg/kg)</th>
-                <th>SD Conv (mg/kg)</th>
-                <th>p (t test)</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr class="table-warning">
-                <td><strong>Ca</strong></td>
-                <td>91</td>
-                <td>142</td>
-                <td>55,6</td>
-                <td>98</td>
-                <td>197</td>
-                <td>84,1</td>
-                <td><strong>0,0213</strong></td>
-              </tr>
-              <tr>
-                <td><strong>Fe</strong></td>
-                <td>95</td>
-                <td>3,2</td>
-                <td>0,746</td>
-                <td>101</td>
-                <td>2,65</td>
-                <td>0,798</td>
-                <td>0,0948</td>
-              </tr>
-              <tr>
-                <td><strong>K</strong></td>
-                <td>90</td>
-                <td>1830</td>
-                <td>1180</td>
-                <td>105</td>
-                <td>1640</td>
-                <td>935</td>
-                <td>0,6440</td>
-              </tr>
-              <tr>
-                <td><strong>Mg</strong></td>
-                <td>96</td>
-                <td>109</td>
-                <td>18,2</td>
-                <td>106</td>
-                <td>102</td>
-                <td>16,9</td>
-                <td>0,0377</td>
-              </tr>
-              <tr>
-                <td><strong>Na</strong></td>
-                <td>94</td>
-                <td>159</td>
-                <td>54,4</td>
-                <td>98</td>
-                <td>214</td>
-                <td>111</td>
-                <td>0,6376</td>
-              </tr>
-              <tr>
-                <td><strong>P</strong></td>
-                <td>94</td>
-                <td>421</td>
-                <td>80,4</td>
-                <td>108</td>
-                <td>439</td>
-                <td>74,7</td>
-                <td>0,8248</td>
-              </tr>
-              <tr>
-                <td><strong>S</strong></td>
-                <td>95</td>
-                <td>1210</td>
-                <td>542</td>
-                <td>108</td>
-                <td>1230</td>
-                <td>478</td>
-                <td>0,4105</td>
-              </tr>
-              <tr>
-                <td><strong>Si</strong></td>
-                <td>84</td>
-                <td>8,99</td>
-                <td>3,39</td>
-                <td>97</td>
-                <td>11,0</td>
-                <td>7,11</td>
-                <td>0,3202</td>
-              </tr>
-              <tr>
-                <td><strong>Zn</strong></td>
-                <td>95</td>
-                <td>3,5</td>
-                <td>1,16</td>
-                <td>101</td>
-                <td>3,36</td>
-                <td>1,42</td>
-                <td>0,6657</td>
-              </tr>
-            </tbody>
-          </table>
+        <div class="text-center border rounded p-2 bg-body-tertiary">
+          <img src="Table.png" alt="Table 3. Elements in Onions: Major Components (mg/kg, fresh weight)" class="img-fluid rounded">
         </div>
       </div>
     </div>
@@ -186,7 +84,7 @@
 
         <div class="calcul-caixa small mb-3">
           <p class="mb-1"><strong>Dades del Ca:</strong> Eco: n1 = 91, mitjana = 142 mg/kg, SD = 55,6 mg/kg (s1² = 3091,36 (mg/kg)²) · Conv: n2 = 98, mitjana = 197 mg/kg, SD = 84,1 mg/kg (s2² = 7072,81 (mg/kg)²)</p>
-          <p class="mb-1"><strong>Càlcul de t:</strong> t = (142 - 197) / arrel(3091,36/91 + 7072,81/98) = -55 / arrel(33,9710 + 72,1715) = -55 / 10,3025 ≈ <strong>-5,339</strong> (valor absolut: <strong>5,339</strong>)</p>
+          <p class="mb-1"><strong>Càlcul de t:</strong> t = (142 - 197) / arrel(3091,36/91 + 7072,81/98) = -55 / arrel(33,9710 + 72,1715) = -55 / 10,3025 ≈ <strong>-5,339</strong> (en valor absolut: <strong>5,339</strong>)</p>
           <p class="mb-0"><strong>Graus de llibertat (df):</strong> df = (33,9710 + 72,1715)² / [(33,9710²/90) + (72,1715²/97)] = 11266,23 / (12,8226 + 53,7000) ≈ <strong>169</strong></p>
         </div>
 
