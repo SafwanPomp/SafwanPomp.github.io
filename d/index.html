@@ -1,159 +1,47 @@
 <!DOCTYPE html>
-<html lang="ca">
+<html lang="ca" data-bs-theme="light">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>web de Safwan</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet">
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/highlight.min.js" integrity="sha512-EBLzUL8XLl+va/zAsmXwS7Z2B1F9HUHkZwyS/VKwh3S7T/U0nF4BaU29EP/ZSf6zgiIxYAnKLu6bJ8dqpmX5uw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/es/core.min.js" integrity="sha512-GuVoeU19Vs7el8GKo3lq2ogzwCIRBuQDnSL0rtHD4KVq3EymKgG4Uj/SEbbggJ+o+ocAcwdbn8hPSgdVPKdPlQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/css.min.js" integrity="sha512-fQhadp2Av4sRhTYd9TEggQW4NrosThwDUXIMLin90uepvmCZG0mRTdPVtHujrXD22qMTtdQlrAEdvWocezI8ow==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/javascript.min.js" integrity="sha512-yfJUrNGEC39mHLjZ37CZG69Ij9Vnan7NHxXVuuBxafgfk4F+n7j/NhNWtyhKGTYEgWfgUqzPYMZJZY1HIsPCbQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/styles/github-dark.min.css" integrity="sha512-rO+olRTkcf304DQBxSWxln8JXCzTHlKnIdnMUwYvQa9/Jd4cQaNkItIUj6Z4nvW1dqK0SKXLbn9h4KwZTNtAyw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-  
-  <style>
-    /* 1. Submenús en mode fosc */
-    body[data-bs-theme="dark"] .dropdown-menu {
-      background-color: #2c2c2c !important;
-      border-color: #444;
-    }
-    body[data-bs-theme="dark"] .dropdown-item {
-      color: #f8f9fa !important;
-    }
-    body[data-bs-theme="dark"] .dropdown-item:hover,
-    body[data-bs-theme="dark"] .dropdown-item:focus {
-      background-color: #3c3c3c !important;
-      color: #ffffff !important;
-    }
-
-    /* 2. Botó mode fosc/clar només icona */
-    #themeToggle {
-      border: none;
-      background: transparent;
-      font-size: 1.3rem;
-      color: inherit;
-    }
-
-    /* 3. Hamburguesa blanca en mode fosc */
-    .navbar-toggler {
-      border: none;
-    }
-    .navbar-toggler-icon {
-      background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%280,0,0,0.7%29' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
-    }
-    body[data-bs-theme="dark"] .navbar-toggler-icon {
-      background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255,255,255,0.9%29' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
-    }
-
-    /* 4. Logo circular i adaptatiu */
-    .logo {
-      width: 40px;
-      height: 40px;
-      object-fit: cover;
-    }
-    @media (max-width: 576px) {
-      .logo {
-        width: 30px;
-        height: 30px;
-      }
-    }
-    @media (min-width: 992px) {
-      .logo {
-        width: 50px;
-        height: 50px;
-      }
-    }
-  </style>
+  <title>2n i 3r Trimestre · Safwan Azzarfan</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.css" rel="stylesheet">
 </head>
-<body data-bs-theme="light">
-  <!-- Navbar -->
-  <nav class="navbar navbar-expand-lg navbar-light shadow sticky-top">
-    <div class="container-fluid">
-      <!-- 5. Logo i text -->
-      <a class="navbar-brand d-flex align-items-center" href="https://safwanpomp.github.io//">
-        <img src="https://safwanpomp.github.io//logo.png" alt="Logo" class="logo rounded-circle me-2">
-        <span class="fw-bold">Web de Safwan</span>
+<body>
+
+  <nav class="navbar navbar-expand-lg bg-body border-bottom mb-4">
+    <div class="container">
+      <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="../index.html">
+        <img src="../logo.png" alt="Logo" width="30" height="30" onerror="this.style.display='none'">
+        <span>Safwan Azzarfan</span>
       </a>
-
-      <!-- Botó menú mòbil -->
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-
-      <!-- Menú -->
-      <div class="collapse navbar-collapse" id="navbarNav">
-        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-          <!-- Projecte 1 -->
-          <li class="nav-item dropdown">
-            <a class="nav-link dropdown-toggle" href="#" id="proj1Dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-              <i class="fa-solid fa-diagram-project me-1"></i> IA vs Google Academy
-            </a>
-            <ul class="dropdown-menu" aria-labelledby="proj1Dropdown">
-              <li><a class="dropdown-item" href="https://safwanpomp.github.io/IA"><i class="fa-solid fa-code me-1"></i> comparem fonts d'informació</a></li>
-              <li><a class="dropdown-item" href="#"><i class="fa-solid fa-database me-1"></i> Projecte 1.2</a></li>
-            </ul>
-          </li>
-          <!-- Projecte 2 -->
-          <li class="nav-item dropdown">
-            <a class="nav-link dropdown-toggle" href="#" id="proj2Dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-              <i class="fa-solid fa-folder-open me-1"></i> Projecte 2
-            </a>
-            <ul class="dropdown-menu" aria-labelledby="proj2Dropdown">
-              <li><a class="dropdown-item" href="#"><i class="fa-solid fa-chart-line me-1"></i> Projecte 2.1</a></li>
-              <li><a class="dropdown-item" href="#"><i class="fa-solid fa-cogs me-1"></i> Projecte 2.2</a></li>
-            </ul>
-          </li>
-             <li class="nav-item dropdown">
-            <a class="nav-link dropdown-toggle" href="#" id="proj2Dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-              <i class="fa-solid fa-folder-open me-1"></i> fzdvhkfxhcvbjnkgfxhvnk
-            </a>
-            <ul class="dropdown-menu" aria-labelledby="proj2Dropdown">
-              <li><a class="dropdown-item" href="https://safwanpomp.github.io/d"><i class=""></i>GOGOGOGO</a></li>
-              <li><a class="dropdown-item" href="#"><i class="fa-solid fa-cogs me-1"></i> Projecte 2.2</a></li>
-            </ul>
-          </li>
-        <!-- Botó mode clar/fosc -->
-        <button id="themeToggle" class="ms-2"><i class="fa-solid fa-moon"></i></button>
+      <div class="ms-auto d-flex gap-2">
+        <a href="../index.html" class="btn btn-sm btn-outline-secondary">Inici</a>
+        <a href="../IA/index.html" class="btn btn-sm btn-outline-primary">1r Trimestre</a>
       </div>
     </div>
   </nav>
 
- <!-- Contingut -->
-  <main class="container py-5">
-    <h1 class="display-5 fw-bold mb-4">Comparació de IA i Google Acadèmic</h1>
-    <p class="lead">Vull comparar diverses eines de IA amb  <a href="https://scholar.google.com/?hl=es">Google Acadèmic</a>. En el meu cas e de comparar 
-      en aquesta pàgina trobaras informació sobre els nutrients de la LIMONA de cultiu ecologic o 
-      cultiu convencional</p>
-    <p> Els nutrients que compararem són:Vitamines,minerals,polifenols,carotenoides...etc</p>
-    <p></p><i> LLM(Lange Language Model)</i> que no és intel·ligencia artificial general perque és intel·ligencia artificial estreta.
-  Jo estudiare el Albercoc, concretamnet si hi ha diferència estadisticament significatives entre l'Albercoc ecològic i convencional.
-  Es a dir, si té més nutrients beneficiosos com: vitamines,minerals,polifenols,carotenoides...etc, un Albercoc ecològic o convencional.</p>
-    <p class="lead"> He buscat en Google Acadèmic " Prunus armeniaca conventional organic,polifenols" i he trobat diversos
-      articles científics que citaré en format APA7 amb taules i gràfics amb experiments reals</p>
-     <p class="lead"> El primer article que compararé amb una IA té la seguent referència APA7. APA7 vol dir Associació Americana
-       de Psicólegs sèptima edició. És molt important perquè és un sistema de citar articles científics que comença amb el cognoms dels autors 
-       i l'inicial del nom seguit de l'any de poblicació entre parèntesi i a continuació el títol de l'article i el nom de la revista i per
-     finalitzar el volum de la revista i la pàgina inicial i final</p>
-    <p class="lead">Sánchez-Bravo, P., Martínez-Tomé, J., Hernández, F., Sendra, E., & Noguera-Artiaga, L. (2023). Conventional vs. organic: 
-      Evaluation of nutritional, functional and sensory quality of Citrus limon. Foods, 12(23), Artículo 4304.<a href="https://doi.org/10.3390/foods12234304"> [cite: 1] </a>
-      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
-  <script>
-    // Mode clar/fosc amb canvi d'icona
-    const themeToggle = document.getElementById('themeToggle');
-    const themeIcon = themeToggle.querySelector('i');
+  <main class="container" style="max-width: 800px;">
+    <div class="p-4 mb-4 border rounded-3 bg-body-tertiary">
+      <span class="badge bg-secondary mb-2">2n Trimestre</span>
+      <h2 class="fw-bold">Encara no començat</h2>
+      <p class="mb-0 text-body-secondary">
+        L'objectiu és saber analitzar dades i treure conclusions pròpies.Cada estudiant analitzarà la contaminació de una ciutat catalana diferent des de l'1 de gener de 1991 fins al 31 de desembre de 2026, hora a hora i dia a dia. També analitzarem com influencia la meteorologia a la contaminació amb dades cada mitja hora des de els anys 90. Per últim ho relacionarem amb les infeccions respiratòries registrades cada dia des del 1 de gener de 2012 dels centres d'atenció primària de la meva ciutat que serà...
+      </p>
+    </div>
 
-    themeToggle.addEventListener('click', () => {
-      if (document.body.getAttribute('data-bs-theme') === 'dark') {
-        document.body.setAttribute('data-bs-theme', 'light');
-        themeIcon.classList.remove('fa-sun');
-        themeIcon.classList.add('fa-moon');
-      } else {
-        document.body.setAttribute('data-bs-theme', 'dark');
-        themeIcon.classList.remove('fa-moon');
-        themeIcon.classList.add('fa-sun');
-      }
-    });
-  </script>
+    <div class="p-4 border rounded-3 bg-body-tertiary">
+      <span class="badge bg-secondary mb-2">3r Trimestre</span>
+      <h2 class="fw-bold">Encara no començat (no interactiu)</h2>
+      <p class="mb-2 text-body-secondary">
+        L'objectiu és ser creatiu utiltzant eines molt avançades de aprenentatge automàtic com ml5.js que permetrà que quan jo miro la càmara del meu ordinador detecti els sentiments de la meva cara i canvii la forma o la cara del personatge de còmic que he triat.
+      </p>
+      <p class="mb-0 small text-body-secondary">
+        <em>Aquest apartat encara no es pot interactuar perquè no hem començat el 3r trimestre.</em>
+      </p>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
