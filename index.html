@@ -3,183 +3,96 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portafoli Digital · Safwan Azzarfan</title>
+  <title>Web de Safwan Azzarfan</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
   <style>
-    :root {
-      --accent-emerald: #0f766e;
-      --accent-amber: #d97706;
-    }
     body {
-      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
-      background-color: var(--bs-body-bg);
+      font-family: system-ui, -apple-system, sans-serif;
     }
-    .nav-custom {
-      backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--bs-border-color);
-    }
-    .hero-box {
-      border-radius: 20px;
-      background: linear-gradient(125deg, rgba(15, 118, 110, 0.1) 0%, rgba(217, 119, 6, 0.08) 100%);
-      border: 1px solid var(--bs-border-color);
-    }
-    .trimester-item {
-      border-left: 5px solid var(--accent-emerald);
+    .caixa-trimestre {
       border-radius: 12px;
-      background-color: var(--bs-tertiary-bg);
-      transition: all 0.25s ease;
-    }
-    .trimester-item:hover {
-      transform: translateX(6px);
-      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.07);
-    }
-    .trimester-item.t2 { border-left-color: #2563eb; }
-    .trimester-item.t3 { border-left-color: var(--accent-amber); }
-    .pill-tag {
-      font-size: 0.75rem;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      font-weight: 700;
-      padding: 0.35rem 0.8rem;
-      border-radius: 50px;
-      background-color: rgba(15, 118, 110, 0.15);
-      color: var(--accent-emerald);
+      border: 1px solid var(--bs-border-color);
     }
   </style>
 </head>
 <body>
 
-  <!-- Navegació superior -->
-  <nav class="navbar navbar-expand-lg sticky-top nav-custom bg-body">
+  <nav class="navbar navbar-expand-lg bg-body border-bottom mb-4">
     <div class="container">
       <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="index.html">
-        <img src="logo.png" alt="Logo" width="30" height="30" class="rounded-circle" onerror="this.style.display='none'">
+        <img src="logo.png" alt="Logo" width="30" height="30" onerror="this.style.display='none'">
         <span>Safwan Azzarfan</span>
       </a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
         <span class="navbar-toggler-icon"></span>
       </button>
-      <div class="collapse navbar-collapse" id="menuPrincipal">
-        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto gap-2 align-items-lg-center">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Inici</a></li>
+          <li class="nav-item"><a class="nav-link" href="IA/index.html">1r Trimestre</a></li>
+          <li class="nav-item"><a class="nav-link disabled" href="#">2n Trimestre</a></li>
+          <li class="nav-item"><a class="nav-link disabled" href="#">3r Trimestre</a></li>
           <li class="nav-item">
-            <a class="nav-link active" href="index.html">Inici</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="IA/index.html">1r Trimestre · Ceba &amp; IA</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="d/index.html">2n Trimestre · Dades</a>
-          </li>
-          <li class="nav-item">
-            <button id="themeBtn" class="btn btn-sm btn-outline-secondary rounded-pill px-3" aria-label="Canviar mode">
-              <i class="fa-solid fa-circle-half-stroke me-1"></i>Tema
-            </button>
+            <button id="canviTema" class="btn btn-sm btn-outline-secondary">Canviar tema</button>
           </li>
         </ul>
       </div>
     </div>
   </nav>
 
-  <!-- Presentació principal -->
-  <header class="container my-5">
-    <div class="hero-box p-4 p-md-5">
-      <div class="row align-items-center g-4">
-        <div class="col-lg-8">
-          <span class="pill-tag mb-3 d-inline-block">Digitalització · Institut Pompeu Fabra</span>
-          <h1 class="display-5 fw-bold mt-2 mb-3">Espai de projectes de Safwan Azzarfan</h1>
-          <p class="lead text-body-secondary mb-3">
-            Aquest lloc web recull els treballs de recerca, anàlisi estadística i programació creativa desenvolupats durant el curs amb el professor <strong>Francesc Pérez</strong>.
+  <main class="container" style="max-width: 900px;">
+    <div class="p-4 mb-4 border rounded-3 bg-body-tertiary">
+      <p class="small text-body-secondary mb-1">Digitalització · Institut Pompeu Fabra</p>
+      <h1 class="fw-bold mb-2">La web de Safwan Azzarfan</h1>
+      <p class="mb-0">
+        Hola, soc en Safwan Azzarfan. Aquí vaig pujant les coses que fem a classe amb el professor Francesc Pérez. De moment només tenim fet el primer trimestre, el segon i el tercer encara no els hem començat.
+      </p>
+    </div>
+
+    <div class="row g-3 mb-5">
+      <div class="col-md-4">
+        <div class="p-3 caixa-trimestre h-100">
+          <span class="badge bg-success mb-2">1r Trimestre</span>
+          <h5 class="fw-bold">IA vs Google Acadèmic i la ceba</h5>
+          <p class="small text-body-secondary">
+            Hem comparat el que diu una IA amb estudis de Google Acadèmic sobre la ceba (<em>Allium cepa</em>) ecològica i convencional, i hem fet la t de Student / Welch per comprovar els documents i les dades.
           </p>
-          <div class="d-flex flex-wrap gap-2">
-            <a href="IA/index.html" class="btn btn-dark px-4 py-2 rounded-pill">
-              Explorar 1r Trimestre <i class="fa-solid fa-arrow-right ms-2"></i>
-            </a>
-            <a href="#pla-curs" class="btn btn-outline-secondary px-4 py-2 rounded-pill">
-              Veure pla del curs
-            </a>
-          </div>
+          <a href="IA/index.html" class="btn btn-sm btn-primary">Entrar al 1r trimestre</a>
         </div>
-        <div class="col-lg-4">
-          <div class="p-4 rounded-4 bg-body border">
-            <h6 class="fw-bold text-uppercase small text-body-secondary mb-3">Fitxa de l'alumne</h6>
-            <ul class="list-unstyled small mb-0 d-grid gap-2">
-              <li><i class="fa-solid fa-user text-success me-2"></i><strong>Autor:</strong> Safwan Azzarfan</li>
-              <li><i class="fa-solid fa-school text-primary me-2"></i><strong>Centre:</strong> INS Pompeu Fabra (Martorell)</li>
-              <li><i class="fa-solid fa-flask text-warning me-2"></i><strong>Tema 1r Trim.:</strong> Ceba (<em>Allium cepa</em>)</li>
-              <li><i class="fa-solid fa-code text-info me-2"></i><strong>Tecnologia:</strong> HTML5 + Bootstrap 5.3.8</li>
-            </ul>
-          </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="p-3 caixa-trimestre h-100 bg-body-tertiary">
+          <span class="badge bg-secondary mb-2">2n Trimestre</span>
+          <h5 class="fw-bold">Encara res</h5>
+          <p class="small text-body-secondary mb-0">
+            Aquest trimestre encara no l'hem fet.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="p-3 caixa-trimestre h-100 bg-body-tertiary">
+          <span class="badge bg-secondary mb-2">3r Trimestre</span>
+          <h5 class="fw-bold">Encara res</h5>
+          <p class="small text-body-secondary mb-0">
+            Aquest trimestre encara no l'hem començat.
+          </p>
         </div>
       </div>
     </div>
-  </header>
+  </main>
 
-  <!-- Llista d'etapes del curs -->
-  <section id="pla-curs" class="container my-5">
-    <h2 class="fw-bold mb-4">Estructura del curs per trimestres</h2>
-
-    <div class="d-grid gap-4">
-      <!-- Bloc 1 -->
-      <div class="trimester-item p-4">
-        <div class="row align-items-center g-3">
-          <div class="col-md-9">
-            <span class="badge bg-success mb-2">Trimestre 01 · En curs</span>
-            <h4 class="fw-bold">Contrast científic: Models de Llenguatge (LLM) vs. Google Acadèmic</h4>
-            <p class="text-body-secondary mb-2">
-              Anàlisi crítica comparant les afirmacions d'una intel·ligència artificial estreta (LLM) amb articles científics revisats. El meu estudi se centra en la composició mineral de la <strong>ceba (<em>Allium cepa</em>) ecològica i convencional</strong>, aplicant el test estadístic <em>t</em> de Welch-Satterthwaite.
-            </p>
-          </div>
-          <div class="col-md-3 text-md-end">
-            <a href="IA/index.html" class="btn btn-success rounded-pill px-4">Obrir estudi</a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Bloc 2 -->
-      <div class="trimester-item t2 p-4">
-        <div class="row align-items-center g-3">
-          <div class="col-md-9">
-            <span class="badge bg-primary mb-2">Trimestre 02</span>
-            <h4 class="fw-bold">Qualitat de l'aire, meteorologia i salut a Catalunya (1991–2026)</h4>
-            <p class="text-body-secondary mb-0">
-              Estudi de sèries temporals horàries de contaminació atmosfèrica d'una ciutat catalana, la seva relació amb variables meteorològiques (cada 30 minuts) i l'impacte en les infeccions respiratòries als CAP des de 2012.
-            </p>
-          </div>
-          <div class="col-md-3 text-md-end">
-            <a href="d/index.html" class="btn btn-outline-primary rounded-pill px-4">Accedir-hi</a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Bloc 3 -->
-      <div class="trimester-item t3 p-4">
-        <div class="row align-items-center g-3">
-          <div class="col-md-9">
-            <span class="badge bg-warning text-dark mb-2">Trimestre 03</span>
-            <h4 class="fw-bold">Reconeixement facial i animació interactiva amb ml5.js</h4>
-            <p class="text-body-secondary mb-0">
-              Aplicació creativa d'aprenentatge automàtic al navegador capaç de detectar expressions facials en temps real a través de la càmera web per modificar l'aparença d'un personatge de còmic.
-            </p>
-          </div>
-          <div class="col-md-3 text-md-end">
-            <span class="badge border text-body-secondary px-3 py-2 rounded-pill">Pendent d'inici</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <footer class="container py-4 mt-5 border-top d-flex flex-wrap justify-content-between align-items-center text-body-secondary small">
-    <span>&copy; 2026 Safwan Azzarfan · INS Pompeu Fabra</span>
-    <span>Matèria de Digitalització</span>
+  <footer class="container py-3 border-top small text-body-secondary">
+    Safwan Azzarfan · Digitalització
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
   <script>
-    document.getElementById('themeBtn').addEventListener('click', () => {
-      const root = document.documentElement;
-      root.setAttribute('data-bs-theme', root.getAttribute('data-bs-theme') === 'dark' ? 'light' : 'dark');
+    document.getElementById('canviTema').addEventListener('click', () => {
+      const html = document.documentElement;
+      html.setAttribute('data-bs-theme', html.getAttribute('data-bs-theme') === 'dark' ? 'light' : 'dark');
     });
   </script>
 </body>
