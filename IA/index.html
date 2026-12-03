@@ -94,18 +94,19 @@
       </div>
     </div>
 
+    <!-- 3A. Calci (Ca) -->
     <div class="card mb-4">
       <div class="card-body">
-        <h5 class="fw-bold">3. Dades i càlculs de la t (amb el Calci, Ca)</h5>
+        <h5 class="fw-bold">3. Comprovació amb la t · Calci (Ca)</h5>
         <p class="small">
-          Per comprovar els números de l'article he agafat el <strong>Calci (Ca)</strong> (en mg/kg). Com que les variàncies no són iguals, fem servir la t i els graus de llibertat de Welch-Satterthwaite (no n1 + n2 − 2):
+          Comencem pel <strong>Calci (Ca)</strong> en mg/kg. Com que les variàncies no són iguals, fem servir la t i els graus de llibertat de Welch-Satterthwaite (no n1 + n2 − 2):
         </p>
 
         <div class="table-responsive mb-3">
           <table class="table table-sm table-bordered text-center align-middle small mb-0">
             <thead class="table-light">
               <tr>
-                <th>Grup</th>
+                <th>Grup (Ca)</th>
                 <th>n</th>
                 <th>Mitjana</th>
                 <th>SD</th>
@@ -133,7 +134,7 @@
 
         <div class="calcul-caixa small mb-3">
           <p class="mb-2">
-            <strong>Pas 1 · Càlcul de t:</strong><br>
+            <strong>Càlcul de t (Ca):</strong><br>
             t =
             <span class="fraccio">
               <span class="num">142 − 197</span>
@@ -147,17 +148,12 @@
             =
             <span class="fraccio">
               <span class="num">−55</span>
-              <span class="den">&radic;106,1425</span>
-            </span>
-            =
-            <span class="fraccio">
-              <span class="num">−55</span>
               <span class="den">10,3025</span>
             </span>
-            &approx; <strong>−5,339</strong> &nbsp;(valor absolut: <strong>5,339</strong>)
+            &approx; <strong>−5,339</strong> &nbsp;(|t| = <strong>5,339</strong>)
           </p>
           <p class="mb-0">
-            <strong>Pas 2 · Graus de llibertat (df) de Welch-Satterthwaite:</strong><br>
+            <strong>Graus de llibertat (df):</strong><br>
             df =
             <span class="fraccio">
               <span class="num">(33,9710 + 72,1715)²</span>
@@ -167,11 +163,6 @@
             <span class="fraccio">
               <span class="num">11266,23</span>
               <span class="den">12,8226 + 53,7000</span>
-            </span>
-            =
-            <span class="fraccio">
-              <span class="num">11266,23</span>
-              <span class="den">66,5226</span>
             </span>
             &approx; 169,36 &rarr; <strong>169</strong>
           </p>
@@ -205,7 +196,114 @@
         </div>
 
         <p class="small mb-0">
-          <strong>Conclusió:</strong> Tant en bilateral com en unilateral el valor 5,339 supera el valor crític de la taula t, i a la taula de l'article el p value del Ca és <strong>0,0213</strong> (menor que 0,05). Per tant, en aquest estudi sí que hi ha diferència en el calci entre la ceba convencional (197 mg/kg) i l'ecològica (142 mg/kg). Això serveix per comprovar les dades dels documents i no fiar-se només del que digui una IA sense contrastar.
+          <strong>Conclusió del Ca:</strong> Tant en bilateral com en unilateral supera el valor crític, i a la taula el p value és <strong>0,0213</strong> (&lt; 0,05), així que en el calci sí que hi ha diferència entre convencional (197 mg/kg) i ecològica (142 mg/kg).
+        </p>
+      </div>
+    </div>
+
+    <!-- 3B. Ferro (Fe) -->
+    <div class="card mb-4">
+      <div class="card-body">
+        <h5 class="fw-bold">4. Comprovació amb la t · Ferro (Fe)</h5>
+        <p class="small">
+          També he fet la comprovació amb el <strong>Ferro (Fe)</strong> en mg/kg seguint el mateix sistema (t i graus de llibertat de Welch-Satterthwaite):
+        </p>
+
+        <div class="table-responsive mb-3">
+          <table class="table table-sm table-bordered text-center align-middle small mb-0">
+            <thead class="table-light">
+              <tr>
+                <th>Grup (Fe)</th>
+                <th>n</th>
+                <th>Mitjana</th>
+                <th>SD</th>
+                <th>Variància (s²)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Ecològica</strong></td>
+                <td>95</td>
+                <td>3,20 mg/kg</td>
+                <td>0,746 mg/kg</td>
+                <td>0,5565 (mg/kg)²</td>
+              </tr>
+              <tr>
+                <td><strong>Convencional</strong></td>
+                <td>101</td>
+                <td>2,65 mg/kg</td>
+                <td>0,798 mg/kg</td>
+                <td>0,6368 (mg/kg)²</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="calcul-caixa small mb-3">
+          <p class="mb-2">
+            <strong>Càlcul de t (Fe):</strong><br>
+            t =
+            <span class="fraccio">
+              <span class="num">3,20 − 2,65</span>
+              <span class="den">&radic;(0,5565/95 + 0,6368/101)</span>
+            </span>
+            =
+            <span class="fraccio">
+              <span class="num">0,55</span>
+              <span class="den">&radic;(0,005858 + 0,006305)</span>
+            </span>
+            =
+            <span class="fraccio">
+              <span class="num">0,55</span>
+              <span class="den">0,1103</span>
+            </span>
+            &approx; <strong>4,987</strong>
+          </p>
+          <p class="mb-0">
+            <strong>Graus de llibertat (df):</strong><br>
+            df =
+            <span class="fraccio">
+              <span class="num">(0,005858 + 0,006305)²</span>
+              <span class="den">(0,005858² / 94) + (0,006305² / 100)</span>
+            </span>
+            =
+            <span class="fraccio">
+              <span class="num">0,0001479</span>
+              <span class="den">0,0000003651 + 0,0000003975</span>
+            </span>
+            &approx; 193,99 &rarr; <strong>194</strong>
+          </p>
+        </div>
+
+        <div class="table-responsive mb-3">
+          <table class="table table-sm table-bordered text-center align-middle small mb-0">
+            <thead class="table-light">
+              <tr>
+                <th>Contrast (&alpha; = 0,05, df &approx; 194)</th>
+                <th>Valor crític taula t</th>
+                <th>Comparació</th>
+                <th>Resultat</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Bilateral</strong></td>
+                <td>&approx; 1,972</td>
+                <td>4,987 &gt; 1,972</td>
+                <td><strong>Diferència significativa</strong></td>
+              </tr>
+              <tr>
+                <td><strong>Unilateral</strong></td>
+                <td>&approx; 1,653</td>
+                <td>4,987 &gt; 1,653</td>
+                <td><strong>Diferència significativa</strong></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="small mb-0">
+          <strong>Conclusió del Fe:</strong> Amb aquestes dades de mostra (mitjanes 3,20 mg/kg en ecològica i 2,65 mg/kg en convencional), el valor 4,987 supera el valor crític de la taula t tant en bilateral com en unilateral, tot i que a la taula de l'article el p value del t test surt <strong>0,0948</strong> (per sobre de 0,05). Això ens recorda que cal fixar-se bé en com es fa el contrast a cada estudi i no fiar-se només d'una resposta ràpida d'una IA.
         </p>
       </div>
     </div>
