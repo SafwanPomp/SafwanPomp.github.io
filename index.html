@@ -3,165 +3,183 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Web de Safwan Azzarfan</title>
+  <title>Portafoli Digital · Safwan Azzarfan</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
   <style>
-    body {
-      background-color: var(--bs-body-bg);
-      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    :root {
+      --accent-emerald: #0f766e;
+      --accent-amber: #d97706;
     }
-    .navbar {
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background-color: var(--bs-body-bg);
+    }
+    .nav-custom {
+      backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--bs-border-color);
     }
-    .card-trimestre {
-      border-radius: 14px;
-      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
-      transition: transform 0.2s ease;
+    .hero-box {
+      border-radius: 20px;
+      background: linear-gradient(125deg, rgba(15, 118, 110, 0.1) 0%, rgba(217, 119, 6, 0.08) 100%);
+      border: 1px solid var(--bs-border-color);
     }
-    .card-trimestre:hover {
-      transform: translateY(-4px);
+    .trimester-item {
+      border-left: 5px solid var(--accent-emerald);
+      border-radius: 12px;
+      background-color: var(--bs-tertiary-bg);
+      transition: all 0.25s ease;
     }
-    .top-blue { border-top: 4px solid #0d6efd; }
-    .top-green { border-top: 4px solid #198754; }
-    .top-orange { border-top: 4px solid #fd7e14; }
-    .icon-badge {
-      width: 44px;
-      height: 44px;
-      border-radius: 50%;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 1rem;
+    .trimester-item:hover {
+      transform: translateX(6px);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.07);
+    }
+    .trimester-item.t2 { border-left-color: #2563eb; }
+    .trimester-item.t3 { border-left-color: var(--accent-amber); }
+    .pill-tag {
+      font-size: 0.75rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      font-weight: 700;
+      padding: 0.35rem 0.8rem;
+      border-radius: 50px;
+      background-color: rgba(15, 118, 110, 0.15);
+      color: var(--accent-emerald);
     }
   </style>
 </head>
 <body>
 
-  <!-- Barra de navegació -->
-  <nav class="navbar navbar-expand-lg sticky-top bg-body">
+  <!-- Navegació superior -->
+  <nav class="navbar navbar-expand-lg sticky-top nav-custom bg-body">
     <div class="container">
       <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="index.html">
-        <img src="logo.png" alt="Logo" width="32" height="32" class="rounded" onerror="this.style.display='none'">
-        <span>Web de Safwan Azzarfan</span>
+        <img src="logo.png" alt="Logo" width="30" height="30" class="rounded-circle" onerror="this.style.display='none'">
+        <span>Safwan Azzarfan</span>
       </a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
         <span class="navbar-toggler-icon"></span>
       </button>
-      <div class="collapse navbar-collapse" id="navbarNav">
-        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
           <li class="nav-item">
-            <a class="nav-link active" href="#trimestres">Els trimestres</a>
+            <a class="nav-link active" href="index.html">Inici</a>
           </li>
-          <li class="nav-item dropdown">
-            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
-              Projectes
-            </a>
-            <ul class="dropdown-menu">
-              <li><a class="dropdown-item" href="IA/index.html"><i class="fa-solid fa-seedling me-2 text-success"></i>1r Trimestre: IA vs Google Acadèmic (Ceba)</a></li>
-              <li><a class="dropdown-item" href="d/index.html"><i class="fa-solid fa-chart-line me-2 text-primary"></i>2n Trimestre: Contaminació</a></li>
-            </ul>
+          <li class="nav-item">
+            <a class="nav-link" href="IA/index.html">1r Trimestre · Ceba &amp; IA</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="d/index.html">2n Trimestre · Dades</a>
+          </li>
+          <li class="nav-item">
+            <button id="themeBtn" class="btn btn-sm btn-outline-secondary rounded-pill px-3" aria-label="Canviar mode">
+              <i class="fa-solid fa-circle-half-stroke me-1"></i>Tema
+            </button>
           </li>
         </ul>
-        <button id="themeToggle" class="btn btn-outline-secondary btn-sm" title="Canviar tema">
-          <i class="fa-solid fa-moon" id="themeIcon"></i>
-        </button>
       </div>
     </div>
   </nav>
 
-  <!-- Capçalera -->
-  <header class="container text-center my-5">
-    <p class="text-primary fw-semibold text-uppercase small mb-2">Digitalització · 3r / 4t d'ESO</p>
-    <h1 class="display-5 fw-bold mb-3">Benvinguts als meus projectes</h1>
-    <p class="lead text-body-secondary mx-auto" style="max-width: 720px;">
-      Soc <strong>Safwan Azzarfan</strong>, alumne de l'<a href="https://agora.xtec.cat/ins-pompeufabra-martorell/" target="_blank">Institut Pompeu Fabra</a>. Aquesta web recull els projectes que faré durant el curs amb el professor Francesc Pérez.
-    </p>
-    <p class="text-body-secondary mx-auto" style="max-width: 720px;">
-      Al llarg del curs aprendré a cercar informació amb esperit crític, analitzar dades i crear projectes amb eines d'aprenentatge automàtic.
-    </p>
+  <!-- Presentació principal -->
+  <header class="container my-5">
+    <div class="hero-box p-4 p-md-5">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-8">
+          <span class="pill-tag mb-3 d-inline-block">Digitalització · Institut Pompeu Fabra</span>
+          <h1 class="display-5 fw-bold mt-2 mb-3">Espai de projectes de Safwan Azzarfan</h1>
+          <p class="lead text-body-secondary mb-3">
+            Aquest lloc web recull els treballs de recerca, anàlisi estadística i programació creativa desenvolupats durant el curs amb el professor <strong>Francesc Pérez</strong>.
+          </p>
+          <div class="d-flex flex-wrap gap-2">
+            <a href="IA/index.html" class="btn btn-dark px-4 py-2 rounded-pill">
+              Explorar 1r Trimestre <i class="fa-solid fa-arrow-right ms-2"></i>
+            </a>
+            <a href="#pla-curs" class="btn btn-outline-secondary px-4 py-2 rounded-pill">
+              Veure pla del curs
+            </a>
+          </div>
+        </div>
+        <div class="col-lg-4">
+          <div class="p-4 rounded-4 bg-body border">
+            <h6 class="fw-bold text-uppercase small text-body-secondary mb-3">Fitxa de l'alumne</h6>
+            <ul class="list-unstyled small mb-0 d-grid gap-2">
+              <li><i class="fa-solid fa-user text-success me-2"></i><strong>Autor:</strong> Safwan Azzarfan</li>
+              <li><i class="fa-solid fa-school text-primary me-2"></i><strong>Centre:</strong> INS Pompeu Fabra (Martorell)</li>
+              <li><i class="fa-solid fa-flask text-warning me-2"></i><strong>Tema 1r Trim.:</strong> Ceba (<em>Allium cepa</em>)</li>
+              <li><i class="fa-solid fa-code text-info me-2"></i><strong>Tecnologia:</strong> HTML5 + Bootstrap 5.3.8</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
   </header>
 
-  <!-- Secció Trimestres -->
-  <main id="trimestres" class="container my-5">
-    <div class="text-center mb-4">
-      <h2 class="fw-bold">Projectes dels tres trimestres</h2>
-      <p class="text-body-secondary">Cada trimestre té el seu propi repte.</p>
-    </div>
+  <!-- Llista d'etapes del curs -->
+  <section id="pla-curs" class="container my-5">
+    <h2 class="fw-bold mb-4">Estructura del curs per trimestres</h2>
 
-    <div class="row g-4">
-      <!-- 1r Trimestre -->
-      <div class="col-md-4">
-        <div class="card h-100 card-trimestre top-blue p-4">
-          <div class="icon-badge bg-primary-subtle text-primary">
-            <i class="fa-solid fa-magnifying-glass-chart"></i>
+    <div class="d-grid gap-4">
+      <!-- Bloc 1 -->
+      <div class="trimester-item p-4">
+        <div class="row align-items-center g-3">
+          <div class="col-md-9">
+            <span class="badge bg-success mb-2">Trimestre 01 · En curs</span>
+            <h4 class="fw-bold">Contrast científic: Models de Llenguatge (LLM) vs. Google Acadèmic</h4>
+            <p class="text-body-secondary mb-2">
+              Anàlisi crítica comparant les afirmacions d'una intel·ligència artificial estreta (LLM) amb articles científics revisats. El meu estudi se centra en la composició mineral de la <strong>ceba (<em>Allium cepa</em>) ecològica i convencional</strong>, aplicant el test estadístic <em>t</em> de Welch-Satterthwaite.
+            </p>
           </div>
-          <h4 class="fw-bold">1r Trimestre</h4>
-          <p class="text-body-secondary small mb-3">Cercar i comparar informació</p>
-          <p class="small">
-            L'objectiu és desenvolupar un <strong>esperit crític i científic</strong>. Compararé la informació de <a href="https://scholar.google.com/" target="_blank">Google Acadèmic</a> amb les respostes d'un model de llenguatge (LLM), que és intel·ligència artificial estreta i no pas intel·ligència artificial general.
-          </p>
-          <p class="small mb-4">
-            Cada estudiant estudiarà una fruita o verdura. En el meu cas, compararé <strong>cebes (<em>Allium cepa</em>) ecològiques i convencionals</strong> per investigar elements minerals beneficiosos com calci, ferro, potassi, magnesi, fòsfor, sofre i zinc.
-          </p>
-          <div class="mt-auto">
-            <a href="IA/index.html" class="btn btn-primary btn-sm w-100">Veure projecte 1r Trimestre</a>
+          <div class="col-md-3 text-md-end">
+            <a href="IA/index.html" class="btn btn-success rounded-pill px-4">Obrir estudi</a>
           </div>
         </div>
       </div>
 
-      <!-- 2n Trimestre -->
-      <div class="col-md-4">
-        <div class="card h-100 card-trimestre top-green p-4">
-          <div class="icon-badge bg-success-subtle text-success">
-            <i class="fa-solid fa-chart-line"></i>
+      <!-- Bloc 2 -->
+      <div class="trimester-item t2 p-4">
+        <div class="row align-items-center g-3">
+          <div class="col-md-9">
+            <span class="badge bg-primary mb-2">Trimestre 02</span>
+            <h4 class="fw-bold">Qualitat de l'aire, meteorologia i salut a Catalunya (1991–2026)</h4>
+            <p class="text-body-secondary mb-0">
+              Estudi de sèries temporals horàries de contaminació atmosfèrica d'una ciutat catalana, la seva relació amb variables meteorològiques (cada 30 minuts) i l'impacte en les infeccions respiratòries als CAP des de 2012.
+            </p>
           </div>
-          <h4 class="fw-bold">2n Trimestre</h4>
-          <p class="text-body-secondary small mb-3">Analitzar dades i extreure conclusions</p>
-          <p class="small">
-            Analitzaré dades de contaminació d'una ciutat catalana, des de l'1 de gener de 1991 fins al 31 de desembre de 2026, per observar-ne l'evolució al llarg del temps.
-          </p>
-          <p class="small mb-4">
-            També estudiaré la relació entre la meteorologia i la contaminació amb dades de cada mitja hora, i relacionaré els resultats amb les infeccions respiratòries registrades als centres d'atenció primària des de l'1 de gener de 2012.
-          </p>
-          <div class="mt-auto">
-            <a href="d/index.html" class="btn btn-outline-success btn-sm w-100">Veure projecte 2n Trimestre</a>
+          <div class="col-md-3 text-md-end">
+            <a href="d/index.html" class="btn btn-outline-primary rounded-pill px-4">Accedir-hi</a>
           </div>
         </div>
       </div>
 
-      <!-- 3r Trimestre -->
-      <div class="col-md-4">
-        <div class="card h-100 card-trimestre top-orange p-4">
-          <div class="icon-badge bg-warning-subtle text-warning">
-            <i class="fa-solid fa-wand-magic-sparkles"></i>
+      <!-- Bloc 3 -->
+      <div class="trimester-item t3 p-4">
+        <div class="row align-items-center g-3">
+          <div class="col-md-9">
+            <span class="badge bg-warning text-dark mb-2">Trimestre 03</span>
+            <h4 class="fw-bold">Reconeixement facial i animació interactiva amb ml5.js</h4>
+            <p class="text-body-secondary mb-0">
+              Aplicació creativa d'aprenentatge automàtic al navegador capaç de detectar expressions facials en temps real a través de la càmera web per modificar l'aparença d'un personatge de còmic.
+            </p>
           </div>
-          <h4 class="fw-bold">3r Trimestre</h4>
-          <p class="text-body-secondary small mb-3">Creativitat amb aprenentatge automàtic</p>
-          <p class="small mb-4">
-            L'objectiu és ser creatiu utilitzant eines molt avançades d'aprenentatge automàtic com <strong>ml5.js</strong>, que permetrà que quan jo miro la càmera del meu ordinador detecti els sentiments de la meva cara i canviï la forma o la cara del personatge de còmic que he triat.
-          </p>
-          <div class="mt-auto">
-            <button class="btn btn-outline-secondary btn-sm w-100" disabled>Properament</button>
+          <div class="col-md-3 text-md-end">
+            <span class="badge border text-body-secondary px-3 py-2 rounded-pill">Pendent d'inici</span>
           </div>
         </div>
       </div>
     </div>
-  </main>
+  </section>
 
-  <footer class="container text-center py-4 mt-5 border-top text-body-secondary small">
-    Projectes de Digitalització · Web de Safwan Azzarfan
+  <footer class="container py-4 mt-5 border-top d-flex flex-wrap justify-content-between align-items-center text-body-secondary small">
+    <span>&copy; 2026 Safwan Azzarfan · INS Pompeu Fabra</span>
+    <span>Matèria de Digitalització</span>
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
   <script>
-    const toggleBtn = document.getElementById('themeToggle');
-    const themeIcon = document.getElementById('themeIcon');
-    toggleBtn.addEventListener('click', () => {
-      const html = document.documentElement;
-      const isDark = html.getAttribute('data-bs-theme') === 'dark';
-      html.setAttribute('data-bs-theme', isDark ? 'light' : 'dark');
-      themeIcon.className = isDark ? 'fa-solid fa-moon' : 'fa-solid fa-sun';
+    document.getElementById('themeBtn').addEventListener('click', () => {
+      const root = document.documentElement;
+      root.setAttribute('data-bs-theme', root.getAttribute('data-bs-theme') === 'dark' ? 'light' : 'dark');
     });
   </script>
 </body>
