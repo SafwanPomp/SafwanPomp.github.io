@@ -16,6 +16,21 @@
       border-radius: 10px;
       padding: 1rem;
     }
+    .fraccio {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      vertical-align: middle;
+      margin: 0 0.25rem;
+      line-height: 1.15;
+    }
+    .fraccio .num {
+      border-bottom: 1px solid currentColor;
+      padding: 0 0.3rem 0.1rem 0.3rem;
+    }
+    .fraccio .den {
+      padding: 0.1rem 0.3rem 0 0.3rem;
+    }
   </style>
 </head>
 <body>
@@ -33,7 +48,7 @@
         <ul class="navbar-nav ms-auto gap-2 align-items-lg-center">
           <li class="nav-item"><a class="nav-link" href="../index.html">Inici</a></li>
           <li class="nav-item"><a class="nav-link active" href="index.html">1r Trimestre</a></li>
-          <li class="nav-item"><a class="nav-link" href="../d/index.html">2n Trimestre</a></li>
+          <li class="nav-item"><a class="nav-link" href="../d/index.html">2n i 3r Trimestre</a></li>
           <li class="nav-item">
             <button id="canviTema" class="btn btn-sm btn-outline-secondary">Canviar tema</button>
           </li>
@@ -50,15 +65,19 @@
 
     <div class="card mb-4">
       <div class="card-body">
-        <h5 class="fw-bold">1. IA vs Google Acadèmic i els estudis</h5>
+        <h5 class="fw-bold">1. IA vs Google Acadèmic, autors i el DOI</h5>
         <p class="small mb-2">
-          A classe hem vist que una IA (com ChatGPT o Gemini) et contesta ràpid, però a vegades diu coses generals sense ensenyar d'on surten. A Google Acadèmic pots buscar estudis científics per comprovar si el que diuen els documents és veritat o no.
+          A classe hem vist que una IA (com ChatGPT o Gemini) et respon ràpid, però a vegades diu coses generals sense ensenyar d'on surten. A Google Acadèmic pots buscar articles científics per veure les dades reals i comprovar si el que diuen els documents té sentit.
         </p>
         <p class="small mb-2">
-          Jo he agafat la <strong>ceba (<em>Allium cepa</em>)</strong> ecològica i convencional d'un estudi (Gundersen et al., 2000) per mirar els minerals en mg/kg i comprovar les dades.
+          Jo he agafat la <strong>ceba (<em>Allium cepa</em>, varietat Hysam)</strong> ecològica i convencional d'un estudi fet a Dinamarca per <strong>Vagn Gundersen, Iben Ellegaard Bechmann, Annette Behrens i Stefan Stürup</strong> (any 2000), publicat a la revista <em>Journal of Agricultural and Food Chemistry</em> (volum 48, número 12, pàgines 6094–6102).
         </p>
+        <div class="p-3 rounded bg-body-tertiary border small mb-2">
+          <strong>Referència (estil APA 7):</strong><br>
+          Gundersen, V., Bechmann, I. E., Behrens, A., &amp; Stürup, S. (2000). Comparative investigation of concentrations of major and trace elements in organic and conventional Danish agricultural crops. 1. Onions (<em>Allium cepa</em> Hysam) and peas (<em>Pisum sativum</em> Ping Pong). <em>Journal of Agricultural and Food Chemistry</em>, 48(12), 6094–6102. https://doi.org/10.1021/jf0009652
+        </div>
         <p class="small mb-0 text-body-secondary">
-          <strong>Document d'on he tret la taula:</strong> Gundersen, V., Bechmann, I. E., Behrens, A., &amp; Stürup, S. (2000). Comparative investigation of concentrations of major and trace elements in organic and conventional Danish agricultural crops. 1. Onions (<em>Allium cepa</em> Hysam) and peas (<em>Pisum sativum</em> Ping Pong). <em>Journal of Agricultural and Food Chemistry</em>, 48(12), 6094–6102.
+          <strong>Què és el DOI?</strong> El DOI (<em>Digital Object Identifier</em>) és com el "DNI" d'un article digital perquè no es perdi encara que canviï l'enllaç de la web. En aquest PDF surt el codi <code>10.1021/jf0009652</code> (i en estil APA 7 s'acostuma a escriure amb <code>https://doi.org/</code> davant quan l'article en té).
         </p>
       </div>
     </div>
@@ -67,7 +86,7 @@
       <div class="card-body">
         <h5 class="fw-bold">2. Taula de l'estudi (Table 3, p. 6096)</h5>
         <p class="small text-body-secondary">
-          Aquesta és la imatge de la taula del document de Gundersen et al. (2000) amb els elements principals en mg/kg de pes fresc:
+          Aquesta és la imatge de la taula del document de Gundersen et al. (2000) amb els elements principals en mg/kg de pes fresc (mitjana, desviació estàndard SD, mínim, màxim i p value del test F i del test t):
         </p>
         <div class="text-center border rounded p-2 bg-body-tertiary">
           <img src="../Table.png" alt="Table 3. Elements in Onions: Major Components (mg/kg, fresh weight)" class="img-fluid rounded">
@@ -77,19 +96,116 @@
 
     <div class="card mb-4">
       <div class="card-body">
-        <h5 class="fw-bold">3. Comprovació amb la t (amb el Ca)</h5>
+        <h5 class="fw-bold">3. Dades i càlculs de la t (amb el Calci, Ca)</h5>
         <p class="small">
-          Ho hem fet per comprovar els números de l'estudi amb el Calci (Ca). Com que les dues variàncies no són iguals, fem servir la fórmula de la t i els graus de llibertat de Welch-Satterthwaite (no n1 + n2 - 2):
+          Per comprovar els números de l'article he agafat el <strong>Calci (Ca)</strong> (en mg/kg). Com que les variàncies no són iguals, fem servir la t i els graus de llibertat de Welch-Satterthwaite (no n1 + n2 − 2):
         </p>
 
+        <div class="table-responsive mb-3">
+          <table class="table table-sm table-bordered text-center align-middle small mb-0">
+            <thead class="table-light">
+              <tr>
+                <th>Grup</th>
+                <th>n</th>
+                <th>Mitjana</th>
+                <th>SD</th>
+                <th>Variància (s²)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Ecològica</strong></td>
+                <td>91</td>
+                <td>142 mg/kg</td>
+                <td>55,6 mg/kg</td>
+                <td>3091,36 (mg/kg)²</td>
+              </tr>
+              <tr>
+                <td><strong>Convencional</strong></td>
+                <td>98</td>
+                <td>197 mg/kg</td>
+                <td>84,1 mg/kg</td>
+                <td>7072,81 (mg/kg)²</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
         <div class="calcul-caixa small mb-3">
-          <p class="mb-1"><strong>Dades del Ca:</strong> Eco: n1 = 91, mitjana = 142 mg/kg, SD = 55,6 mg/kg (s1² = 3091,36 (mg/kg)²) · Conv: n2 = 98, mitjana = 197 mg/kg, SD = 84,1 mg/kg (s2² = 7072,81 (mg/kg)²)</p>
-          <p class="mb-1"><strong>Càlcul de t:</strong> t = (142 - 197) / arrel(3091,36/91 + 7072,81/98) = -55 / arrel(33,9710 + 72,1715) = -55 / 10,3025 ≈ <strong>-5,339</strong> (en valor absolut: <strong>5,339</strong>)</p>
-          <p class="mb-0"><strong>Graus de llibertat (df):</strong> df = (33,9710 + 72,1715)² / [(33,9710²/90) + (72,1715²/97)] = 11266,23 / (12,8226 + 53,7000) ≈ <strong>169</strong></p>
+          <p class="mb-2">
+            <strong>Pas 1 · Càlcul de t:</strong><br>
+            t =
+            <span class="fraccio">
+              <span class="num">142 − 197</span>
+              <span class="den">&radic;(3091,36/91 + 7072,81/98)</span>
+            </span>
+            =
+            <span class="fraccio">
+              <span class="num">−55</span>
+              <span class="den">&radic;(33,9710 + 72,1715)</span>
+            </span>
+            =
+            <span class="fraccio">
+              <span class="num">−55</span>
+              <span class="den">&radic;106,1425</span>
+            </span>
+            =
+            <span class="fraccio">
+              <span class="num">−55</span>
+              <span class="den">10,3025</span>
+            </span>
+            &approx; <strong>−5,339</strong> &nbsp;(valor absolut: <strong>5,339</strong>)
+          </p>
+          <p class="mb-0">
+            <strong>Pas 2 · Graus de llibertat (df) de Welch-Satterthwaite:</strong><br>
+            df =
+            <span class="fraccio">
+              <span class="num">(33,9710 + 72,1715)²</span>
+              <span class="den">(33,9710² / 90) + (72,1715² / 97)</span>
+            </span>
+            =
+            <span class="fraccio">
+              <span class="num">11266,23</span>
+              <span class="den">12,8226 + 53,7000</span>
+            </span>
+            =
+            <span class="fraccio">
+              <span class="num">11266,23</span>
+              <span class="den">66,5226</span>
+            </span>
+            &approx; 169,36 &rarr; <strong>169</strong>
+          </p>
+        </div>
+
+        <div class="table-responsive mb-3">
+          <table class="table table-sm table-bordered text-center align-middle small mb-0">
+            <thead class="table-light">
+              <tr>
+                <th>Contrast (&alpha; = 0,05, df &approx; 169)</th>
+                <th>Valor crític taula t</th>
+                <th>Comparació</th>
+                <th>Resultat</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Bilateral</strong></td>
+                <td>&approx; 1,974</td>
+                <td>5,339 &gt; 1,974</td>
+                <td><strong>Diferència significativa</strong></td>
+              </tr>
+              <tr>
+                <td><strong>Unilateral</strong></td>
+                <td>&approx; 1,654</td>
+                <td>5,339 &gt; 1,654</td>
+                <td><strong>Diferència significativa</strong></td>
+              </tr>
+            </tbody>
+          </table>
         </div>
 
         <p class="small mb-0">
-          <strong>Què surt al final:</strong> Si mirem la taula t amb α = 0,05 i df ≈ 169, el valor crític ronda 1,974 (bilateral) o 1,654 (unilateral). Com que 5,339 és més gran i el p value de la taula és 0,0213 (menor que 0,05), sí que hi ha diferència significativa en el Ca entre la ceba convencional (197 mg/kg) i l'ecològica (142 mg/kg). Això ens ajuda a comprovar els documents i a no fiar-nos només del que digui una IA a ull.
+          <strong>Conclusió:</strong> Tant en bilateral com en unilateral el valor 5,339 supera el valor crític de la taula t, i a la taula de l'article el p value del Ca és <strong>0,0213</strong> (menor que 0,05). Per tant, en aquest estudi sí que hi ha diferència en el calci entre la ceba convencional (197 mg/kg) i l'ecològica (142 mg/kg). Això serveix per comprovar les dades dels documents i no fiar-se només del que digui una IA sense contrastar.
         </p>
       </div>
     </div>
