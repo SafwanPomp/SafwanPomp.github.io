@@ -1,4 +1,5 @@
-<!DOCTYPE html>
+
+  <!DOCTYPE html>
 <html lang="ca" data-bs-theme="light">
 <head>
   <meta charset="UTF-8">
@@ -21,6 +22,19 @@
     body {
       font-family: system-ui, -apple-system, sans-serif;
       line-height: 1.65;
+    }
+    .dropdown-menu {
+      border-radius: 12px;
+      padding: 0.45rem;
+      min-width: 245px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    }
+    .dropdown-item {
+      border-radius: 8px;
+      padding: 0.55rem 0.75rem;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
     }
     .capcalera-principal {
       border-bottom: 3px solid var(--verd-fosc);
@@ -126,27 +140,72 @@
     <div class="container" style="max-width: 920px;">
       <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="../index.html">
         <img src="../logo.png" alt="Logo" width="30" height="30" onerror="this.style.display='none'">
-        <span>Safwan Azzarfan</span>
+        <span>Web de Safwan</span>
       </a>
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
         <span class="navbar-toggler-icon"></span>
       </button>
       <div class="collapse navbar-collapse" id="menu">
-        <ul class="navbar-nav ms-auto gap-2 align-items-lg-center">
-          <li class="nav-item"><a class="nav-link" href="../index.html">Inici</a></li>
-          <li class="nav-item"><a class="nav-link active fw-semibold" href="index.html">1r Trimestre</a></li>
-          <li class="nav-item"><a class="nav-link" href="../2n Trimestre/index.html">2n Trimestre</a></li>
-          <li class="nav-item"><a class="nav-link" href="../3r Trimestre/index.html">3r Trimestre</a></li>
-          <li class="nav-item">
-            <button id="canviTema" class="btn btn-sm btn-outline-secondary">Canviar tema</button>
+        <ul class="navbar-nav me-auto ms-lg-3 gap-2 align-items-lg-center">
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle fw-medium active" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              <i class="fa-solid fa-diagram-project me-1"></i> Primer Trimestre
+            </a>
+            <ul class="dropdown-menu">
+              <li>
+                <a class="dropdown-item" href="#fonts">
+                  <i class="fa-solid fa-code"></i>
+                  <span>Comparem fonts d'informació</span>
+                </a>
+              </li>
+              <li>
+                <a class="dropdown-item" href="#calculs">
+                  <i class="fa-solid fa-database"></i>
+                  <span>T d'estudiant (Ca, Fe, Mg, P)</span>
+                </a>
+              </li>
+            </ul>
+          </li>
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle text-body-secondary" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              <i class="fa-solid fa-folder me-1"></i> Segon trimestre
+            </a>
+            <ul class="dropdown-menu">
+              <li>
+                <a class="dropdown-item" href="../2n%20Trimestre/index.html">
+                  <i class="fa-solid fa-chart-line"></i>
+                  <span>Dades i contaminació</span>
+                </a>
+              </li>
+            </ul>
+          </li>
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle text-body-secondary" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              <i class="fa-solid fa-folder me-1"></i> Tercer trimestre
+            </a>
+            <ul class="dropdown-menu">
+              <li>
+                <a class="dropdown-item" href="../3r%20Trimestre/index.html">
+                  <i class="fa-solid fa-face-smile"></i>
+                  <span>ml5.js i personatge de còmic</span>
+                </a>
+              </li>
+            </ul>
           </li>
         </ul>
+
+        <div class="d-flex align-items-center gap-2 mt-2 mt-lg-0">
+          <a href="../index.html" class="btn btn-sm btn-link text-decoration-none text-body">Inici</a>
+          <button id="canviTema" class="btn btn-sm btn-outline-secondary">Canviar tema</button>
+        </div>
       </div>
     </div>
   </nav>
 
   <main class="container mb-5" style="max-width: 920px;">
-    <div class="capcalera-principal">
+    <div id="fonts" class="capcalera-principal">
       <h1 class="fw-bold mb-1">Estudi de la ceba ecològica i convencional</h1>
       <p class="small text-body-secondary mb-0">1r Trimestre · IA vs Google Acadèmic · Safwan Azzarfan</p>
     </div>
@@ -155,7 +214,6 @@
       <strong>Context:</strong> Jo he buscat un article científic a Google Acadèmic per comparar una resposta d'IA amb dades reals de la ceba (<em>Allium cepa</em>, varietat Hysam) ecològica vs. convencional. L'estudi és de <strong>Vagn Gundersen, Iben Ellegaard Bechmann, Annette Behrens i Stefan Stürup</strong> (2000), a <em>Journal of Agricultural and Food Chemistry</em>, 48(12), 6094–6102. El DOI de l'article és <code>10.1021/jf0009652</code> (en APA 7 s'escriu <code>https://doi.org/10.1021/jf0009652</code>).
     </div>
 
-    <!-- Taula original -->
     <h5 class="titol-apartat">Taula de l'article (Table 3, p. 6096)</h5>
     <p class="small text-body-secondary">
       Captura de la taula de Gundersen et al. (2000) amb els elements principals en mg/kg de pes fresc:
@@ -163,6 +221,8 @@
     <div class="taula-imatge text-center border rounded p-3 bg-body-tertiary mb-4">
       <img src="../Table.png" alt="Table 3. Elements in Onions: Major Components (mg/kg, fresh weight)" class="img-fluid rounded">
     </div>
+
+    <div id="calculs"></div>
 
     <!-- 1. CALCI (Ca) -->
     <h5 class="titol-apartat">1. Calci (Ca) · Dades, càlcul t i conclusió</h5>
