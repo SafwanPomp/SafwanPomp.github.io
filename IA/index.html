@@ -1,5 +1,4 @@
-
-  <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="ca" data-bs-theme="light">
 <head>
   <meta charset="UTF-8">
@@ -222,6 +221,14 @@
       <img src="../Table.png" alt="Table 3. Elements in Onions: Major Components (mg/kg, fresh weight)" class="img-fluid rounded">
     </div>
 
+    <h5 class="titol-apartat">Taula de valors crítics de la t</h5>
+    <p class="small text-body-secondary">
+      Taula utilitzada per consultar els valors crítics segons els graus de llibertat (DF) i la probabilitat (P):
+    </p>
+    <div class="taula-imatge text-center border rounded p-3 bg-body-tertiary mb-4">
+      <img src="../TableT.png" alt="Taula de valors crítics de t" class="img-fluid rounded">
+    </div>
+
     <div id="calculs"></div>
 
     <!-- 1. CALCI (Ca) -->
@@ -295,17 +302,17 @@
     <div class="row g-3 mb-2 small">
       <div class="col-md-6">
         <div class="caixa-bilateral">
-          <div class="fw-bold mb-1">Contrast bilateral (&alpha; = 0,05, df &approx; 169)</div>
+          <div class="fw-bold mb-1">Taula t · DF &approx; 200 (A = 0,999 / P = 0,001)</div>
           <p class="mb-0">
-            Valor crític &approx; 1,974. Com que 5,339 &gt; 1,974, hi ha diferència significativa entre ecològica (142 mg/kg) i convencional (197 mg/kg).
+            Valor de la taula = <strong>3,340</strong>. Com que |t| = <strong>5,339</strong> és més gran que 3,340 (5,339 &gt; 3,340), hi ha diferència molt clara entre ecològica (142 mg/kg) i convencional (197 mg/kg), i a la taula de l'article el p value surt 0,0213.
           </p>
         </div>
       </div>
       <div class="col-md-6">
         <div class="caixa-unilateral">
-          <div class="fw-bold mb-1">Contrast unilateral (&alpha; = 0,05, df &approx; 169)</div>
+          <div class="fw-bold mb-1">Taula t · DF &approx; 200 (A = 0,95 / P = 0,05)</div>
           <p class="mb-0">
-            Valor crític &approx; 1,654. Com que 5,339 &gt; 1,654 (i el p value de la taula és 0,0213), també surt diferència significativa en el Ca.
+            Valor de la taula = <strong>1,972</strong>. Amb 5,339 &gt; 1,972 se supera àmpliament el llindar de P = 0,05 (i també el de P = 0,001 amb 3,340).
           </p>
         </div>
       </div>
@@ -382,17 +389,17 @@
     <div class="row g-3 mb-2 small">
       <div class="col-md-6">
         <div class="caixa-bilateral">
-          <div class="fw-bold mb-1">Contrast bilateral (&alpha; = 0,05, df &approx; 194)</div>
+          <div class="fw-bold mb-1">Taula t · DF &approx; 200 (A = 0,999 / P = 0,001)</div>
           <p class="mb-0">
-            Valor crític &approx; 1,972. Amb aquestes dades de mostra (3,20 vs. 2,65 mg/kg), 4,987 &gt; 1,972 (a la taula el p value del t test surt 0,0948).
+            Valor de la taula = <strong>3,340</strong>. Amb t = <strong>4,987</strong> (4,987 &gt; 3,340), supera fins i tot el valor de P = 0,001 amb les dades mostrals (3,20 vs. 2,65 mg/kg).
           </p>
         </div>
       </div>
       <div class="col-md-6">
         <div class="caixa-unilateral">
-          <div class="fw-bold mb-1">Contrast unilateral (&alpha; = 0,05, df &approx; 194)</div>
+          <div class="fw-bold mb-1">Taula t · DF &approx; 200 (A = 0,95 / P = 0,05)</div>
           <p class="mb-0">
-            Valor crític &approx; 1,653. Amb 4,987 &gt; 1,653 se supera el llindar unilateral per a aquestes dades mostrals.
+            Valor de la taula = <strong>1,972</strong>. Amb 4,987 &gt; 1,972 supera el llindar de P = 0,05 (a la taula de l'article el p value del t test surt 0,0948).
           </p>
         </div>
       </div>
@@ -469,17 +476,17 @@
     <div class="row g-3 mb-2 small">
       <div class="col-md-6">
         <div class="caixa-bilateral">
-          <div class="fw-bold mb-1">Contrast bilateral (&alpha; = 0,05, df &approx; 194)</div>
+          <div class="fw-bold mb-1">Taula t · DF &approx; 200 (A = 0,99 / P = 0,01)</div>
           <p class="mb-0">
-            Valor crític &approx; 1,972. Com que 2,824 &gt; 1,972 (i p value = 0,0377 a la taula), hi ha diferència significativa entre 109 mg/kg i 102 mg/kg.
+            Valor de la taula = <strong>2,601</strong>. Com que t = <strong>2,824</strong> és més gran que 2,601 (2,824 &gt; 2,601), supera el llindar de A = 0,99 / P = 0,01 (i no arriba a P = 0,005 que és 2,839).
           </p>
         </div>
       </div>
       <div class="col-md-6">
         <div class="caixa-unilateral">
-          <div class="fw-bold mb-1">Contrast unilateral (&alpha; = 0,05, df &approx; 194)</div>
+          <div class="fw-bold mb-1">Taula t · DF &approx; 200 (A = 0,95 / P = 0,05)</div>
           <p class="mb-0">
-            Valor crític &approx; 1,653. També supera el valor crític unilateral (2,824 &gt; 1,653).
+            Valor de la taula = <strong>1,972</strong>. Amb 2,824 &gt; 1,972 (i p value = 0,0377 a la taula), hi ha diferència significativa entre 109 mg/kg i 102 mg/kg.
           </p>
         </div>
       </div>
@@ -556,17 +563,17 @@
     <div class="row g-3 mb-2 small">
       <div class="col-md-6">
         <div class="caixa-bilateral">
-          <div class="fw-bold mb-1">Contrast bilateral (&alpha; = 0,05, df &approx; 191)</div>
+          <div class="fw-bold mb-1">Taula t · DF &approx; 200 (A = 0,95 / P = 0,05)</div>
           <p class="mb-0">
-            Valor crític &approx; 1,972. Com que 1,640 &lt; 1,972 (i p value = 0,8248 a la taula), no hi ha diferència significativa en el P.
+            Valor de la taula = <strong>1,972</strong>. Com que |t| = <strong>1,640</strong> és menor que 1,972 (1,640 &lt; 1,972), no hi ha diferència significativa en el P (a la taula p value = 0,8248).
           </p>
         </div>
       </div>
       <div class="col-md-6">
         <div class="caixa-unilateral">
-          <div class="fw-bold mb-1">Contrast unilateral (&alpha; = 0,05, df &approx; 191)</div>
+          <div class="fw-bold mb-1">Taula t · DF &approx; 200 (A = 0,90 / P = 0,10)</div>
           <p class="mb-0">
-            Valor crític &approx; 1,653. En unilateral està just per sota (1,640 &lt; 1,653), així que tampoc supera el llindar.
+            Valor de la taula = <strong>1,652</strong>. Com que 1,640 és menor que 1,652 (1,640 &lt; 1,652), tampoc arriba al valor de la columna A = 0,90 / P = 0,10.
           </p>
         </div>
       </div>
