@@ -1,1 +1,294 @@
+<!DOCTYPE html>
+<html lang="ca" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Comparació IA i Google Acadèmic · Safwan Azzarfan</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <style>
+    :root {
+      --verd-fosc: #1e6b3b;
+      --verd-clar: #eaf6ee;
+      --verd-vora: #88c49e;
+      --crema-context: #fdf8e8;
+      --crema-vora: #e6c36a;
+    }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      line-height: 1.65;
+    }
+    .dropdown-menu {
+      border-radius: 12px;
+      padding: 0.45rem;
+      min-width: 245px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    }
+    .dropdown-item {
+      border-radius: 8px;
+      padding: 0.55rem 0.75rem;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+    .capcalera-principal {
+      border-bottom: 3px solid var(--verd-fosc);
+      padding-bottom: 0.7rem;
+      margin-bottom: 1.5rem;
+    }
+    .caixa-context {
+      background-color: var(--crema-context);
+      border-left: 4px solid var(--crema-vora);
+      border-radius: 4px;
+      padding: 0.95rem 1.15rem;
+      margin-bottom: 1.5rem;
+    }
+    .titol-apartat {
+      color: var(--verd-fosc);
+      border-left: 4px solid var(--verd-fosc);
+      padding-left: 0.65rem;
+      font-weight: 700;
+      margin-top: 2rem;
+      margin-bottom: 1rem;
+    }
+    .taula-estil thead th {
+      background-color: var(--verd-fosc) !important;
+      color: #ffffff !important;
+      border-color: var(--verd-fosc) !important;
+      font-weight: 600;
+    }
+    .caixa-calcul {
+      background-color: var(--verd-clar);
+      border: 1px solid var(--verd-vora);
+      border-left: 4px solid var(--verd-fosc);
+      border-radius: 6px;
+      padding: 1rem 1.2rem;
+      margin-bottom: 1.25rem;
+    }
+    .etiqueta-calcul {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--verd-fosc);
+      margin-bottom: 0.5rem;
+    }
+    .caixa-imatge {
+      text-align: center;
+      border: 1px solid var(--bs-border-color);
+      border-radius: 8px;
+      padding: 1rem;
+      background-color: var(--bs-tertiary-bg);
+      margin-bottom: 1.25rem;
+    }
+    .caixa-imatge img {
+      max-height: 460px;
+      width: auto;
+      max-width: 100%;
+      border-radius: 6px;
+    }
+    [data-bs-theme="dark"] .caixa-context,
+    [data-bs-theme="dark"] .caixa-calcul {
+      background-color: rgba(30, 107, 59, 0.16);
+    }
+  </style>
+</head>
+<body>
 
+  <nav class="navbar navbar-expand-lg bg-body border-bottom mb-4">
+    <div class="container" style="max-width: 920px;">
+      <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="../index.html">
+        <img src="../logo.png" alt="Logo" width="30" height="30" onerror="this.style.display='none'">
+        <span>Web de Safwan</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav me-auto ms-lg-3 gap-2 align-items-lg-center">
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle fw-medium active" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              <i class="fa-solid fa-diagram-project me-1"></i> Primer Trimestre
+            </a>
+            <ul class="dropdown-menu">
+              <li>
+                <a class="dropdown-item" href="Index.html">
+                  <i class="fa-solid fa-code"></i>
+                  <span>Comparem fonts d'informació</span>
+                </a>
+              </li>
+              <li>
+                <a class="dropdown-item" href="../IA/index.html">
+                  <i class="fa-solid fa-database"></i>
+                  <span>T d'estudiant (Ca, Fe, Mg, P)</span>
+                </a>
+              </li>
+            </ul>
+          </li>
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle text-body-secondary" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              <i class="fa-solid fa-folder me-1"></i> Segon trimestre
+            </a>
+            <ul class="dropdown-menu">
+              <li>
+                <a class="dropdown-item" href="../2n%20Trimestre/index.html">
+                  <i class="fa-solid fa-chart-line"></i>
+                  <span>Dades i contaminació</span>
+                </a>
+              </li>
+            </ul>
+          </li>
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle text-body-secondary" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              <i class="fa-solid fa-folder me-1"></i> Tercer trimestre
+            </a>
+            <ul class="dropdown-menu">
+              <li>
+                <a class="dropdown-item" href="../3r%20Trimestre/index.html">
+                  <i class="fa-solid fa-face-smile"></i>
+                  <span>ml5.js i personatge de còmic</span>
+                </a>
+              </li>
+            </ul>
+          </li>
+        </ul>
+
+        <div class="d-flex align-items-center gap-2 mt-2 mt-lg-0">
+          <a href="../index.html" class="btn btn-sm btn-link text-decoration-none text-body">Inici</a>
+          <button id="canviTema" class="btn btn-sm btn-outline-secondary">Canviar tema</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container mb-5" style="max-width: 920px;">
+    <div class="capcalera-principal">
+      <h1 class="fw-bold mb-1">Comparació de la IA i Google Acadèmic</h1>
+      <p class="small text-body-secondary mb-0">1r Trimestre · Digitalització · Institut Pompeu Fabra · Safwan Azzarfan</p>
+    </div>
+
+    <div class="caixa-context small">
+      <p class="mb-2">
+        La IA que utilitzem és un <strong>LLM</strong> (<em>Large Language Model</em> o model de llenguatge gegant) com ChatGPT, Gemini, Claude, Copilot, Grok o Perplexity, dins de la matèria de <strong>Digitalització</strong> a l'<strong>Institut Pompeu Fabra</strong> amb el professor <strong>Francesc Pérez</strong>. Un LLM és intel·ligència artificial estreta i pot donar respostes que semblen correctes o ben redactades, però cal comprovar-les amb proves reals.
+      </p>
+      <p class="mb-2">
+        <strong>Objectiu i investigació:</strong> tenir <strong>esperit crític i científic</strong> comparant la resposta de la IA sobre la ceba (<em>Allium cepa</em>) ecològica vs. convencional amb un article científic real de <strong>Google Acadèmic</strong>. Els investigadors de l'estudi són <strong>Vagn Gundersen, Iben Ellegaard Bechmann, Annette Behrens i Stefan Stürup</strong> (2000).
+      </p>
+      <p class="mb-0">
+        <strong>Format APA 7:</strong> <em>American Psychological Association</em> (7a edició). Comença amb els cognoms dels autors i la inicial del nom, l'any entre parèntesis, el títol de l'article, el nom de la revista, el volum, el número i les pàgines, amb el DOI.
+      </p>
+    </div>
+
+    <div class="caixa-calcul small">
+      <div class="etiqueta-calcul">Referència APA 7 dels investigadors</div>
+      <p class="mb-0">
+        Gundersen, V., Bechmann, I. E., Behrens, A., &amp; Stürup, S. (2000). Comparative investigation of concentrations of major and trace elements in organic and conventional Danish agricultural crops. <em>Journal of Agricultural and Food Chemistry</em>, <em>48</em>(12), 6094–6102. https://doi.org/10.1021/jf0009652
+      </p>
+    </div>
+
+    <h5 class="titol-apartat">1. Captures de la resposta de la IA sobre la ceba</h5>
+    <p class="small text-body-secondary">
+      Captures de la consulta a la IA sobre les diferències minerals i nutricionals entre la ceba ecològica i convencional:
+    </p>
+    <div class="caixa-imatge">
+      <img src="../IA/IACeba1.png" alt="Captura 1 de la resposta de la IA sobre la ceba" class="img-fluid">
+    </div>
+    <div class="caixa-imatge">
+      <img src="../IA/IACeba2.png" alt="Captura 2 de la resposta de la IA sobre la ceba" class="img-fluid">
+    </div>
+    <div class="caixa-imatge">
+      <img src="../IA/IACeba3.png" alt="Captura 3 de la resposta de la IA sobre la ceba" class="img-fluid">
+    </div>
+
+    <h5 class="titol-apartat">2. Dades de la investigació (Ca, Fe, Mg, P i resta d'elements)</h5>
+    <p class="small text-body-secondary">
+      Taula resum de les dades de Gundersen et al. (2000) per als quatre elements estudiats en detall (<strong>Ca</strong>, <strong>Fe</strong>, <strong>Mg</strong> i <strong>P</strong>) en <code>mg/kg</code> i <code>(mg/kg)²</code>, juntament amb la resta d'elements analitzats en la mateixa taula de l'article (<strong>K</strong>, <strong>Na</strong>, <strong>S</strong>, <strong>Si</strong> i <strong>Zn</strong>):
+    </p>
+
+    <div class="table-responsive mb-3">
+      <table class="table table-sm table-bordered text-center align-middle small mb-0 taula-estil">
+        <thead>
+          <tr>
+            <th>Element</th>
+            <th>Ecològica (n · mitjana · SD)</th>
+            <th>Variància ecològica (s²)</th>
+            <th>Convencional (n · mitjana · SD)</th>
+            <th>Variància convencional (s²)</th>
+            <th>p value (t test article)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Ca</strong></td>
+            <td>n = 91 · 142 mg/kg · SD 55,6 mg/kg</td>
+            <td>3091,36 (mg/kg)²</td>
+            <td>n = 98 · 197 mg/kg · SD 84,1 mg/kg</td>
+            <td>7072,81 (mg/kg)²</td>
+            <td><strong>0,0213</strong></td>
+          </tr>
+          <tr>
+            <td><strong>Fe</strong></td>
+            <td>n = 95 · 3,20 mg/kg · SD 0,746 mg/kg</td>
+            <td>0,5565 (mg/kg)²</td>
+            <td>n = 101 · 2,65 mg/kg · SD 0,798 mg/kg</td>
+            <td>0,6368 (mg/kg)²</td>
+            <td>0,0948</td>
+          </tr>
+          <tr>
+            <td><strong>Mg</strong></td>
+            <td>n = 96 · 109 mg/kg · SD 18,2 mg/kg</td>
+            <td>331,24 (mg/kg)²</td>
+            <td>n = 106 · 102 mg/kg · SD 16,9 mg/kg</td>
+            <td>285,61 (mg/kg)²</td>
+            <td><strong>0,0377</strong></td>
+          </tr>
+          <tr>
+            <td><strong>P</strong></td>
+            <td>n = 94 · 421 mg/kg · SD 80,4 mg/kg</td>
+            <td>6464,16 (mg/kg)²</td>
+            <td>n = 108 · 439 mg/kg · SD 74,7 mg/kg</td>
+            <td>5580,09 (mg/kg)²</td>
+            <td>0,8248</td>
+          </tr>
+          <tr>
+            <td><strong>Altres elements (K, Na, S, Si, Zn)</strong></td>
+            <td>K: 1830 · Na: 159 · S: 1210 · Si: 8,99 · Zn: 3,5 mg/kg</td>
+            <td>Dades en mg/kg a Table 3</td>
+            <td>K: 1640 · Na: 214 · S: 1230 · Si: 11,0 · Zn: 3,36 mg/kg</td>
+            <td>Dades en mg/kg a Table 3</td>
+            <td>K: 0,6440 · Na: 0,6376 · S: 0,4105 · Si: 0,3202 · Zn: 0,6657</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="caixa-imatge">
+      <img src="../IA/Table.png" alt="Table 3 de Gundersen et al. (2000)" class="img-fluid">
+    </div>
+
+    <h5 class="titol-apartat">3. Conclusió i esperit crític</h5>
+    <div class="caixa-calcul small">
+      <p class="mb-2">
+        La IA <strong>pot encertar en algunes coses</strong> (per exemple, en idees generals o en elements com el magnesi o el fòsfor), però <strong>no sempre és veritat el que diu</strong> ni coincideix exactament amb les dades experimentals (com passa en el calci, on l'estudi de Gundersen et al. mostra una mitjana de 197 mg/kg en convencional davant de 142 mg/kg en ecològica).
+      </p>
+      <p class="mb-0">
+        Per això, <strong>no ens hem de fiar de coses sense proves</strong>: cal contrastar sempre amb articles científics reals a Google Acadèmic, citar bé en APA 7 i revisar els números amb les seves unitats (<code>mg/kg</code> i <code>(mg/kg)²</code>). Pots veure els càlculs complets de la <em>t</em> d'estudiant a <a href="../IA/index.html">l'apartat de càlculs</a>.
+      </p>
+    </div>
+  </main>
+
+  <footer class="container py-3 border-top small text-body-secondary" style="max-width: 920px;">
+    Safwan Azzarfan · 1r Trimestre
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    document.getElementById('canviTema').addEventListener('click', () => {
+      const html = document.documentElement;
+      html.setAttribute('data-bs-theme', html.getAttribute('data-bs-theme') === 'dark' ? 'light' : 'dark');
+    });
+  </script>
+</body>
+</html>
